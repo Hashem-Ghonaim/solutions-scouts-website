@@ -5,9 +5,8 @@ import type { Locale } from './i18n';
  * final details. They come from env so nothing is hardcoded in components.
  */
 export const site = {
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://solutionscouts.com').replace(/\/$/, ''),
-  // TODO(Hashem): final contact email
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'CONTACT_EMAIL',
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://solutionsscouts.com').replace(/\/$/, ''),
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@solutionsscouts.com',
   // TODO(Hashem): WhatsApp number in international format, digits only (e.g. 2010xxxxxxx)
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || 'WHATSAPP_NUMBER',
   address: {
