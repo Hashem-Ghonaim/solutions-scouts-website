@@ -38,7 +38,7 @@ export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
             <h3>{f.contact}</h3>
             <ul>
               <li>{isPlaceholder(site.email) ? <span className="todo">{site.email}</span> : <a href={`mailto:${site.email}`} className="ltr">{site.email}</a>}</li>
-              <li>{isPlaceholder(site.whatsapp) ? <span className="todo">{site.whatsapp}</span> : <a href={`https://wa.me/${site.whatsapp}`} className="ltr">+{site.whatsapp}</a>}</li>
+              <li>{isPlaceholder(site.whatsapp) ? <span className="todo">{site.whatsapp}</span> : <a href={`https://wa.me/${site.whatsapp}`} className="ltr">{site.whatsappDisplay}</a>}</li>
             </ul>
             <h3 style={{ marginTop: 28 }}>{f.social}</h3>
             <div className="socials">

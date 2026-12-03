@@ -7,12 +7,12 @@ import type { Locale } from './i18n';
 export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://solutionsscouts.com').replace(/\/$/, ''),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@solutionsscouts.com',
-  // TODO(Hashem): WhatsApp number in international format, digits only (e.g. 2010xxxxxxx)
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || 'WHATSAPP_NUMBER',
+  // WhatsApp in international format, digits only (used in wa.me links)
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '201036623265',
+  whatsappDisplay: '+20 10 36623265',
   address: {
-    // TODO(Hashem): final address
-    en: process.env.NEXT_PUBLIC_ADDRESS_EN || 'ADDRESS',
-    ar: process.env.NEXT_PUBLIC_ADDRESS_AR || 'ADDRESS',
+    en: process.env.NEXT_PUBLIC_ADDRESS_EN || 'Egypt',
+    ar: process.env.NEXT_PUBLIC_ADDRESS_AR || 'مصر',
   } as Record<Locale, string>,
   // TODO(Hashem): real social profile links
   social: [
