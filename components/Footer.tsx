@@ -3,6 +3,7 @@ import type { Locale, Messages } from '@/lib/i18n';
 import { site } from '@/lib/site';
 import { BrandSymbol, Logo } from './Logo';
 import { isPlaceholder } from '@/lib/site';
+import LangLabel from './LangLabel';
 
 export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
   const f = m.footer;
@@ -49,7 +50,7 @@ export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
           <span>{f.copyright}</span>
           <nav aria-label="Legal">
             <Link href={L('/privacy')} className="link-ghost">{f.privacy}</Link>
-            <Link href={`/${other}`} hrefLang={other} lang={other} className="link-ghost">{m.nav.langOther}</Link>
+            <Link href={`/${other}`} hrefLang={other} lang={other} className="lang-toggle"><LangLabel to={other} /></Link>
           </nav>
         </div>
       </div>

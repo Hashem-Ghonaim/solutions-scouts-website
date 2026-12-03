@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Locale, Messages } from '@/lib/i18n';
 import { Logo } from './Logo';
 import { Arrow, Close } from './Icons';
+import LangLabel from './LangLabel';
 
 export default function Header({ locale, nav }: { locale: Locale; nav: Messages['nav'] }) {
   const pathname = usePathname() || `/${locale}`;
@@ -40,8 +41,8 @@ export default function Header({ locale, nav }: { locale: Locale; nav: Messages[
   }, [open]);
 
   const LangToggle = (
-    <Link href={switchHref} className="lang-toggle" hrefLang={other} lang={other} aria-label={nav.langLabel} prefetch={false}>
-      <span className={locale === 'en' ? 'on' : ''}>EN</span><span className="sep">/</span><span className={locale === 'ar' ? 'on' : ''}>عربي</span>
+    <Link href={switchHref} className="lang-toggle" hrefLang={other} lang={other} prefetch={false}>
+      <LangLabel to={other} />
     </Link>
   );
 

@@ -227,8 +227,10 @@ html[lang='ar'] .eyebrow { font-size: 0.95rem; text-transform: none; }
   transition: color 0.25s, border-color 0.25s;
 }
 .lang-toggle:hover { color: var(--white); border-color: rgba(255, 255, 255, 0.4); }
-.lang-toggle .sep { opacity: 0.4; }
-.lang-toggle .on { color: var(--signal-yellow); }
+.lang-toggle { gap: 8px; padding: 0 14px; color: var(--white); }
+.lang-word { font-family: var(--font-poppins), sans-serif; font-weight: 600; font-size: 0.875rem; line-height: 1; letter-spacing: 0.04em; }
+.lang-word--ar { font-family: var(--font-plex-ar), Tahoma, sans-serif; font-size: 0.95rem; letter-spacing: 0; }
+.flag { width: 20px; height: 14px; border-radius: 3px; flex: none; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28); }
 .header__cta { display: none; }
 .menu-btn {
   width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line-dark);
