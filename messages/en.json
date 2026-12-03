@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "siteName": "Solutions Scouts",
+    "home": {
+      "title": "Solutions Scouts | Websites and Business Systems",
+      "description": "Solutions Scouts designs and builds premium websites, business systems and web apps for companies that want software that works, looks the part, and goes live fast."
+    },
+    "services": {
+      "title": "Services | Solutions Scouts",
+      "description": "Websites, custom business systems, web apps, and launch and support. Designed and engineered under one roof."
+    },
+    "websites": {
+      "title": "Website Design and Development | Solutions Scouts",
+      "description": "Fast, bilingual, premium websites for brands and businesses: marketing sites, landing pages, portfolios and online stores."
+    },
+    "systems": {
+      "title": "Custom Business Systems and Web Apps | Solutions Scouts",
+      "description": "Custom POS, inventory, bookings, dashboards and internal tools built around how your team really works."
+    },
+    "care": {
+      "title": "Launch, Hosting and Support | Solutions Scouts",
+      "description": "Hosting setup, domains, monitoring, backups, updates and monthly support plans that keep your product running."
+    },
+    "work": {
+      "title": "Selected Work | Solutions Scouts",
+      "description": "Websites, systems and web apps we have scouted, designed and built."
+    },
+    "process": {
+      "title": "How We Work | Solutions Scouts",
+      "description": "Scout. Plan. Build. Launch. A clear process with working demos every week and no disappearing on go-live day."
+    },
+    "about": {
+      "title": "About | Solutions Scouts",
+      "description": "Solutions Scouts is a product-minded build studio for websites, business systems and web apps."
+    },
+    "contact": {
+      "title": "Start a Project | Solutions Scouts",
+      "description": "Tell us what you need to build. We reply within one business day."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Solutions Scouts",
+      "description": "How Solutions Scouts collects, uses and protects your information."
+    },
+    "notFound": {
+      "title": "Page not found | Solutions Scouts",
+      "description": "This page could not be found."
+    }
+  },
+  "slogan": {
+    "line1": "Scout the need.",
+    "line2": "Build the solution."
+  },
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "process": "Process",
+    "about": "About",
+    "contact": "Contact",
+    "start": "Start a project",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "home": "Home",
+    "primary": "Primary",
+    "langLabel": "Switch language",
+    "langOther": "عربي",
+    "langCurrent": "EN",
+    "logoLabel": "Solutions Scouts, home"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "viewCase": "View case study",
+    "seeAll": "See all work",
+    "prev": "Previous",
+    "next": "Next",
+    "dragHint": "Drag to explore",
+    "backHome": "Back to home",
+    "loading": "Loading",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappText": "Hi Solutions Scouts, I'd like to talk about a project.",
+    "placeholderShot": "Screenshot coming soon",
+    "todo": "To be confirmed"
+  },
+  "hero": {
+    "eyebrow": "Websites and systems, built right",
+    "sub": "We design and build premium websites and business systems for companies that want things that work, look the part, and go live fast.",
+    "cta1": "Start a project",
+    "cta2": "See our work",
+    "trust": [
+      "Websites",
+      "Business systems",
+      "Web apps"
+    ],
+    "scroll": "Scroll",
+    "mock": {
+      "url": "yourbrand.com",
+      "navA": "Products",
+      "navB": "About",
+      "navC": "Contact",
+      "heroTitle": "Built for what's next",
+      "heroBtn": "Get started",
+      "dashTitle": "Today's orders",
+      "dashLive": "Live",
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "rows": [
+        [
+          "#1042",
+          "Paid"
+        ],
+        [
+          "#1043",
+          "Ready"
+        ],
+        [
+          "#1044",
+          "New"
+        ]
+      ],
+      "chartLabel": "Weekly sales",
+      "deployed": "Live in production",
+      "newOrder": "New order"
+    }
+  },
+  "positioning": {
+    "eyebrow": "How we think",
+    "text": "Most agencies start by building. We start by scouting. We learn how your business actually runs, then build the website or system that fits it, and stay until it works."
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What we build",
+    "lead": "Three ways we help. One team that designs, engineers and stays with you after launch.",
+    "items": [
+      {
+        "slug": "websites",
+        "title": "Websites",
+        "body": "Fast, premium websites for brands and businesses. Marketing sites, portfolios, landing pages, and online stores, designed to convert and built to last.",
+        "tags": [
+          "Next.js",
+          "CMS",
+          "SEO",
+          "Bilingual"
+        ]
+      },
+      {
+        "slug": "systems",
+        "title": "Business systems",
+        "body": "Custom systems that run the daily work: point of sale, inventory, bookings, dashboards, and internal tools. Built around how your team really works.",
+        "tags": [
+          "POS",
+          "Inventory",
+          "Dashboards",
+          "Roles and permissions"
+        ]
+      },
+      {
+        "slug": "systems",
+        "title": "Web apps and integrations",
+        "body": "Web apps, client portals, and integrations between the tools you already use. Secure, scalable, and easy to hand over.",
+        "tags": [
+          "Supabase",
+          "APIs",
+          "Auth",
+          "Automation"
+        ]
+      }
+    ]
+  },
+  "servicesPage": {
+    "eyebrow": "Services",
+    "title": "Everything it takes to go live, and stay live.",
+    "lead": "From the first discovery call to the monthly support plan, design and engineering happen under one roof.",
+    "includes": "What's included",
+    "explore": "Explore",
+    "blocks": [
+      {
+        "slug": "websites",
+        "title": "Websites",
+        "short": "Marketing sites, landing pages, portfolios and online stores.",
+        "body": "Fast, premium websites for brands and businesses. Designed to convert visitors into clients, engineered to load fast on any phone, and bilingual from day one.",
+        "includes": [
+          "UX and UI design",
+          "Responsive build",
+          "CMS",
+          "Bilingual setup",
+          "SEO foundation",
+          "Analytics",
+          "Speed budget"
+        ]
+      },
+      {
+        "slug": "systems",
+        "title": "Business systems and web apps",
+        "short": "POS, inventory, bookings, dashboards, portals and integrations.",
+        "body": "Custom systems that run the daily work, built around how your team really works. Plus web apps, client portals and integrations between the tools you already use.",
+        "includes": [
+          "Workflow discovery",
+          "Database design",
+          "Roles and permissions",
+          "Dashboards and reports",
+          "Data import",
+          "Training",
+          "Support"
+        ]
+      },
+      {
+        "slug": "care",
+        "title": "Launch, hosting and support",
+        "short": "Hosting, domains, monitoring, backups and support plans.",
+        "body": "We set everything up properly, keep it monitored and backed up, and stay on call with monthly support plans. We don't disappear on go-live day.",
+        "includes": [
+          "Hosting setup",
+          "Domains and email",
+          "Monitoring",
+          "Backups",
+          "Updates",
+          "Monthly support plans"
+        ]
+      }
+    ],
+    "detail": {
+      "websites": {
+        "eyebrow": "Websites",
+        "title": "Websites that work as hard as you do.",
+        "lead": "Marketing sites, portfolios, landing pages and online stores. Designed to convert, built to last, and fast on every device.",
+        "fitTitle": "A good fit if you need",
+        "fit": [
+          "A new company website that finally looks the part",
+          "A landing page for a launch or campaign",
+          "An Arabic and English site done properly, RTL included",
+          "An online store you can manage yourself"
+        ]
+      },
+      "systems": {
+        "eyebrow": "Business systems and web apps",
+        "title": "Software shaped around your team.",
+        "lead": "Point of sale, inventory, bookings, dashboards, internal tools, client portals and integrations. Built around the way your business actually runs.",
+        "fitTitle": "A good fit if you",
+        "fit": [
+          "Run your daily work on spreadsheets and WhatsApp",
+          "Need a cashier, inventory or booking system that fits you",
+          "Want one dashboard instead of five disconnected tools",
+          "Need a portal for your clients or field team"
+        ]
+      },
+      "care": {
+        "eyebrow": "Launch, hosting and support",
+        "title": "Go live calmly. Stay live confidently.",
+        "lead": "Hosting, domains and email, monitoring, backups, updates and monthly support. The unglamorous work that keeps your product running.",
+        "fitTitle": "A good fit if you",
+        "fit": [
+          "Have a site or system without anyone looking after it",
+          "Need proper hosting, backups and monitoring",
+          "Want a team on call for changes and fixes",
+          "Are moving from an old host or provider"
+        ]
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Process",
+    "title": "Scout. Plan. Build. Launch.",
+    "lead": "A clear path from first call to go-live, with working software in your hands every week.",
+    "steps": [
+      {
+        "title": "Scout",
+        "body": "We sit with you, map your workflow, and find the real problem before writing a line of code.",
+        "deliverables": [
+          "Discovery workshop",
+          "Workflow map",
+          "Problem statement and goals"
+        ]
+      },
+      {
+        "title": "Plan",
+        "body": "Scope, structure, and design direction agreed upfront. You see what you're getting.",
+        "deliverables": [
+          "Scope and fixed price",
+          "Sitemap or system structure",
+          "Design direction and key screens"
+        ]
+      },
+      {
+        "title": "Build",
+        "body": "Weekly working demos. Clean code, real data, and your feedback shaping each step.",
+        "deliverables": [
+          "Weekly working demos",
+          "Staging link you can try",
+          "Content and data import"
+        ]
+      },
+      {
+        "title": "Launch",
+        "body": "Deployment, training, and support. We don't disappear on go-live day.",
+        "deliverables": [
+          "Deployment and handover",
+          "Team training",
+          "Support plan"
+        ]
+      }
+    ]
+  },
+  "processPage": {
+    "eyebrow": "How we work",
+    "title": "A process you can actually see.",
+    "lead": "Four phases, clear deliverables at every step, and working software every week. No black boxes.",
+    "deliverablesTitle": "Deliverables",
+    "phase": "Phase",
+    "needTitle": "What we need from you",
+    "need": [
+      "One decision-maker who can give clear feedback",
+      "Access to the people who do the work every day",
+      "Your content, logos and any existing data",
+      "Accounts or access for domains and tools you already use",
+      "Around one hour per week for the demo call"
+    ]
+  },
+  "work": {
+    "eyebrow": "Work",
+    "title": "Selected work",
+    "lead": "A few things we've scouted and built. Client names are shared only with permission.",
+    "filters": {
+      "all": "All",
+      "websites": "Websites",
+      "systems": "Systems",
+      "apps": "Apps"
+    },
+    "yours": {
+      "tag": "Next",
+      "title": "Your project here",
+      "body": "Got something to build? Let's scout it together.",
+      "cta": "Start a project"
+    },
+    "projects": [
+      {
+        "slug": "cafe-pos-system",
+        "category": "systems",
+        "tag": "Business system",
+        "title": "Café and cashier management system",
+        "outcome": "POS, orders, inventory and reports in one system the whole team uses every day.",
+        "challenge": "A busy café was running orders on paper, stock in a spreadsheet and daily totals in someone's head. Shifts didn't add up and nobody knew what was really selling.",
+        "scouted": "We spent time on the floor during rush hour, mapped how an order moves from the counter to the kitchen to the cash drawer, and listed every report the owner checked by hand.",
+        "built": "A touch-first cashier screen, live order tickets, ingredient-level inventory that deducts with every sale, shift open and close, and an owner dashboard with daily and weekly reports.",
+        "result": "One system for the whole team. Result metrics to be confirmed with the client before publishing.",
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "PostgreSQL",
+          "Tailwind"
+        ]
+      },
+      {
+        "slug": "medical-device-reference",
+        "category": "apps",
+        "tag": "Web app",
+        "title": "Medical device reference web app",
+        "outcome": "A searchable device and accessory reference for sales and field teams.",
+        "challenge": "Sales and field teams were digging through PDFs and chat threads to answer one question: which accessory fits which device?",
+        "scouted": "We interviewed reps about the questions they get from clients, and found that three filters answered almost every one of them.",
+        "built": "A fast, mobile-first reference app with instant search, device and accessory relationships, compatibility filters, and an admin panel to keep the catalog current.",
+        "result": "Answers in seconds instead of minutes. Result metrics to be confirmed with the client before publishing.",
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "Vercel"
+        ]
+      }
+    ],
+    "case": {
+      "challenge": "The challenge",
+      "scouted": "What we scouted",
+      "built": "What we built",
+      "result": "The result",
+      "stack": "Stack",
+      "gallery": "Gallery",
+      "next": "Next project",
+      "permission": "Client name and screenshots will be added after permission is confirmed."
+    }
+  },
+  "why": {
+    "eyebrow": "Why us",
+    "title": "Why teams pick us",
+    "lead": "We are a small, senior team. You talk to the people who build your product.",
+    "items": [
+      "We start with your business, not a template.",
+      "Design and engineering under one roof, so nothing gets lost in handoff.",
+      "Fast, secure, bilingual by default: Arabic and English done properly, right to left included.",
+      "Straight communication. Clear scope, clear price, clear dates."
+    ]
+  },
+  "marquee": {
+    "label": "Capabilities",
+    "items": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind",
+      "Vercel",
+      "REST APIs",
+      "Arabic RTL",
+      "SEO",
+      "Analytics",
+      "Payments"
+    ]
+  },
+  "stats": {
+    "eyebrow": "In numbers",
+    "items": [
+      {
+        "value": 0,
+        "suffix": "+",
+        "label": "Projects delivered"
+      },
+      {
+        "value": 0,
+        "suffix": "",
+        "label": "Systems in daily use"
+      },
+      {
+        "value": 0,
+        "suffix": "",
+        "label": "Avg. weeks to launch"
+      },
+      {
+        "value": 0,
+        "suffix": "/7",
+        "label": "Client support"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Clients",
+    "title": "In their words",
+    "items": []
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "How long does a project take?",
+        "a": "A marketing website usually takes 2 to 4 weeks. A custom system takes 6 to 12 weeks depending on scope."
+      },
+      {
+        "q": "Do you work in Arabic and English?",
+        "a": "Yes. Both languages are built in from day one, including full RTL layouts."
+      },
+      {
+        "q": "Who owns the code?",
+        "a": "You do. Source code and accounts are handed over at the end."
+      },
+      {
+        "q": "Do you provide hosting and support?",
+        "a": "Yes. We set up hosting and offer monthly support plans."
+      },
+      {
+        "q": "How does pricing work?",
+        "a": "Fixed price per scope after a short discovery call. No surprises."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Got something to build?",
+    "body": "Tell us about it. We'll scout it with you.",
+    "button": "Start a project"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "A build studio that scouts first.",
+    "story": "Solutions Scouts is a product-minded build studio. We started by building the systems businesses kept asking for, and kept going. Today we design and build websites, business systems and web apps for companies across the region.",
+    "valuesTitle": "What we stand for",
+    "values": [
+      {
+        "title": "Strategic",
+        "body": "Every decision traces back to a business goal, not a trend."
+      },
+      {
+        "title": "Reliable",
+        "body": "Clear dates, honest updates, and software that keeps running."
+      },
+      {
+        "title": "Approachable",
+        "body": "Plain language, direct access to the team, no jargon walls."
+      },
+      {
+        "title": "Driven",
+        "body": "We care about the result after launch, not just the launch."
+      }
+    ],
+    "teamTitle": "The team",
+    "teamLead": "A small, senior team. More faces coming soon.",
+    "team": [
+      {
+        "name": "Hashem Ghonaim",
+        "role": "Tech Lead"
+      }
+    ],
+    "morphwave": {
+      "eyebrow": "Part of Morphive",
+      "body": "Solutions Scouts is the technology arm of Morphive, bringing product thinking and engineering to the group's clients and partners."
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's scout your project.",
+    "lead": "Tell us what you need. A real person replies within one business day.",
+    "modalTitle": "Start a project",
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Phone or WhatsApp",
+      "company": "Company (optional)",
+      "need": "What do you need?",
+      "budget": "Budget range (optional)",
+      "timeline": "Timeline (optional)",
+      "message": "Tell us about your project",
+      "consent": "I agree that Solutions Scouts may contact me about this request."
+    },
+    "needs": [
+      "Website",
+      "Business system",
+      "Web app",
+      "Not sure"
+    ],
+    "budgets": [
+      "Select a range",
+      "Under 15,000 EGP",
+      "15,000 to 40,000 EGP",
+      "40,000 to 100,000 EGP",
+      "100,000 to 250,000 EGP",
+      "More than 250,000 EGP",
+      "Not sure yet"
+    ],
+    "timelines": [
+      "Select a timeline",
+      "As soon as possible",
+      "Within 1 month",
+      "1 to 3 months",
+      "Flexible"
+    ],
+    "submit": "Send project brief",
+    "sending": "Sending",
+    "success": "Thanks. We'll reply within one business day.",
+    "successSub": "A copy of what you sent is on its way to your inbox.",
+    "again": "Send another",
+    "error": "Something went wrong. Please try again or reach us on WhatsApp.",
+    "rateLimited": "Too many requests. Please try again in a while.",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email.",
+      "phone": "Enter a valid phone number, digits only (8 to 15).",
+      "need": "Pick at least one option.",
+      "message": "Tell us a little more (at least 10 characters).",
+      "consent": "Please confirm so we can reply."
+    },
+    "side": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "location": "Location",
+      "hours": "Working hours",
+      "hoursValue": "Sunday to Thursday, 10:00 to 18:00",
+      "chat": "Chat on WhatsApp"
+    },
+    "previewNote": "This is a preview link, so the form does not send yet. Reach us on WhatsApp in the meantime."
+  },
+  "footer": {
+    "tagline": "A product-minded build studio for websites, business systems and web apps.",
+    "explore": "Explore",
+    "services": "Services",
+    "contact": "Contact",
+    "social": "Follow",
+    "privacy": "Privacy",
+    "copyright": "© 2026 Solutions Scouts. A Morphive company.",
+    "backTop": "Back to top"
+  },
+  "privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy policy",
+    "updated": "Last updated: December 2026",
+    "review": "Template: to be reviewed by the owner before launch.",
+    "sections": [
+      {
+        "h": "What we collect",
+        "p": "When you send us a project brief we collect the details you enter: your name, email, phone, company and message. We do not use advertising cookies."
+      },
+      {
+        "h": "How we use it",
+        "p": "We use your details only to reply to your request and, if we work together, to deliver the project. We never sell your information."
+      },
+      {
+        "h": "Analytics",
+        "p": "We use privacy-friendly, cookieless analytics to understand which pages are useful. No personal profiles are created."
+      },
+      {
+        "h": "Storage and retention",
+        "p": "Messages are stored with trusted providers and kept only as long as needed for the purpose above or required by law."
+      },
+      {
+        "h": "Your rights",
+        "p": "You can ask us to access, correct or delete your information at any time by contacting us."
+      },
+      {
+        "h": "Contact",
+        "p": "Questions about this policy? Reach us through the contact page."
+      }
+    ]
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Even our scouts couldn't find this page.",
+    "body": "The page may have moved, or the link might be off by a character.",
+    "cta": "Back to home"
+  }
+}
