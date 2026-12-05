@@ -885,3 +885,15 @@ html[lang='ar'] .hero__title { font-size: clamp(2.4rem, 5vw, 4.6rem); }
 @media (min-width: 760px) { .case-gallery--2 { grid-template-columns: 1fr 1fr; } .case-gallery--3 { grid-template-columns: 1.6fr 1fr 1fr; } }
 .case-shot { border-radius: var(--r-card); overflow: hidden; background: #fff; box-shadow: var(--shadow-light); }
 .case-shot img { width: 100%; height: 100%; object-fit: cover; display: block; max-height: 620px; }
+
+/* gallery with a phone screenshot: desktop shots + framed phone */
+@media (min-width: 760px) {
+  .case-gallery--phone { grid-template-columns: 1fr 320px; column-gap: 40px; }
+  .case-gallery--phone .case-shot { grid-column: 1; }
+  .case-gallery--phone .case-phone { grid-column: 2; grid-row: 1 / span 2; }
+}
+.case-gallery--phone { align-items: center; }
+.case-gallery--phone .case-shot img { height: auto; max-height: none; }
+.case-phone { justify-self: center; width: 100%; max-width: 300px; padding: 12px; border-radius: 44px; background: #0b0f19; box-shadow: 0 40px 70px -30px rgba(25, 40, 71, 0.5), inset 0 0 0 2px #2a3245; }
+.case-phone__screen { border-radius: 32px; overflow: hidden; aspect-ratio: 390 / 844; background: #fff; }
+.case-phone__screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }

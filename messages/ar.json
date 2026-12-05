@@ -397,6 +397,8 @@
         "logo": "/work/logos/morphive-hub.webp",
         "logoDark": true,
         "gallery": [
+          "/work/morphive-hub/audit.webp",
+          "/work/morphive-hub/services.webp",
           "/work/morphive-hub/mobile.webp"
         ],
         "stack": [
@@ -584,6 +586,8 @@
         "logo": "/work/logos/mostafa-elbanna.webp",
         "logoDark": false,
         "gallery": [
+          "/work/mostafa-elbanna/services.webp",
+          "/work/mostafa-elbanna/case-studies.webp",
           "/work/mostafa-elbanna/mobile.webp"
         ],
         "stack": [

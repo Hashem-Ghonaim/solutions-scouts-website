@@ -65,8 +65,14 @@ export default async function CaseStudy({ params }: P) {
         {p.gallery.length ? (
           <div className="container" style={{ marginTop: 'clamp(48px,7vw,96px)' }} data-reveal>
             <h2 className="h3-label">{c.gallery}</h2>
-            <div className={`case-gallery case-gallery--${Math.min(p.gallery.length, 3)}`}>
-              {p.gallery.map((g) => <div className="case-shot" key={g}><img src={asset(g)} alt={p.title} loading="lazy" /></div>)}
+            <div className={`case-gallery case-gallery--${Math.min(p.gallery.length, 3)}${p.gallery.some((g) => g.includes('mobile')) ? ' case-gallery--phone' : ''}`}>
+              {p.gallery.map((g) =>
+                g.includes('mobile') ? (
+                  <div className="case-phone" key={g}><div className="case-phone__screen"><img src={asset(g)} alt={p.title} loading="lazy" /></div></div>
+                ) : (
+                  <div className="case-shot" key={g}><img src={asset(g)} alt={p.title} loading="lazy" /></div>
+                ),
+              )}
             </div>
           </div>
         ) : null}
