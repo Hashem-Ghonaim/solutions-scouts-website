@@ -394,8 +394,8 @@
         "category": "websites",
         "url": "https://www.morphivehub.com",
         "cover": "/work/morphive-hub/cover.webp",
-        "logo": "/work/logos/morphive-hub.webp",
-        "logoDark": true,
+        "logo": "/work/logos/morphive-hub.svg",
+        "logoDark": false,
         "gallery": [
           "/work/morphive-hub/audit.webp",
           "/work/morphive-hub/services.webp",

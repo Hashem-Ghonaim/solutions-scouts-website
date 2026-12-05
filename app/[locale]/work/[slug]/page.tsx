@@ -41,9 +41,9 @@ export default async function CaseStudy({ params }: P) {
         </div>
       </PageHero>
 
-      <section className="section section--light" style={{ paddingTop: 0 }}>
+      <section className="section section--light cut-top">
         <div className="container case-media" data-reveal>
-          <div className="case-cover"><img src={asset(p.cover)} alt={p.title} /></div>
+          <div className="case-cover">{p.url ? <div className="case-cover__bar"><i /><i /><i /></div> : null}<img src={asset(p.cover)} alt={p.title} /></div>
         </div>
         <div className="container case-body">
           <div data-reveal>

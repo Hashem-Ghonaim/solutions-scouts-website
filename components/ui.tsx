@@ -20,15 +20,37 @@ export function SectionHead({ eyebrow, title, lead, id, split = false, children 
   );
 }
 
-/** Splits a line into masked words for the CSS word reveal. */
+/** Splits a line into masked words for the CSS word reveal.
+ *  Runs of Latin words/numbers are kept together in one LTR group, so English
+ *  names inside Arabic headings (e.g. "Morphive Hub") keep their order. */
 export function Words({ text, start = 0 }: { text: string; start?: number }) {
+  const words = text.replace(/[⁦-⁩]/g, '').split(' ').filter(Boolean);
+  const isLatin = (w: string) => !/[؀-ۿ]/.test(w);
+  const groups: { ltr: boolean; words: string[] }[] = [];
+  for (const w of words) {
+    const ltr = isLatin(w);
+    const last = groups[groups.length - 1];
+    if (last && last.ltr && ltr) last.words.push(w);
+    else groups.push({ ltr, words: [w] });
+  }
+  let i = start;
+  const word = (w: string) => {
+    const n = i++;
+    return (
+      <span key={n}>
+        <span className="w"><span style={{ ['--i' as string]: n }}>{w}</span></span>{' '}
+      </span>
+    );
+  };
   return (
     <>
-      {text.split(' ').map((w, i) => (
-        <span key={i}>
-          <span className="w"><span style={{ ['--i' as string]: start + i }}>{w}</span></span>{' '}
-        </span>
-      ))}
+      {groups.map((g, gi) =>
+        g.ltr && g.words.length > 1 ? (
+          <span key={`g${gi}`} dir="ltr" style={{ display: 'inline-block', unicodeBidi: 'isolate' }}>{g.words.map(word)}</span>
+        ) : (
+          g.words.map(word)
+        ),
+      )}
     </>
   );
 }
