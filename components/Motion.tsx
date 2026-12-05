@@ -239,7 +239,11 @@ export default function Motion() {
 
   return (
     <div className="wipe" ref={wipeRef} aria-hidden="true">
-      <BrandSymbol tone="color-dark" />
+      <div className="wipe__panel" />
+      <div className="wipe__mark">
+        <BrandSymbol tone="color-dark" />
+        <span className="wipe__bar"><i /></span>
+      </div>
     </div>
   );
 }
