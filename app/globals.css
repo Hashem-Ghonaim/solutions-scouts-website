@@ -783,30 +783,30 @@ select.field__input option { background: var(--navy-700); color: var(--white); }
 
 /* page transition: diagonal navy panel + animated symbol */
 .wipe { position: fixed; inset: 0; z-index: 180; pointer-events: none; visibility: hidden; display: grid; place-items: center; }
-.wipe.is-run { visibility: visible; animation: wipeHide 0s linear 0.62s forwards; }
+.wipe.is-run { visibility: visible; animation: wipeHide 0s linear 0.42s forwards; }
 @keyframes wipeHide { to { visibility: hidden; } }
 .wipe__panel { position: absolute; inset: -20vh -30vw; background: radial-gradient(60vw 60vh at 50% 50%, #22335799, transparent 70%), var(--urban-navy); transform: skewX(-12deg); }
-.wipe.is-run .wipe__panel { animation: wipePanel 0.62s var(--ease) forwards; }
-@keyframes wipePanel { 0%, 45% { transform: translateX(0) skewX(-12deg); } 100% { transform: translateX(-135%) skewX(-12deg); } }
+.wipe.is-run .wipe__panel { animation: wipePanel 0.42s var(--ease) forwards; }
+@keyframes wipePanel { 0%, 30% { transform: translateX(0) skewX(-12deg); } 100% { transform: translateX(-135%) skewX(-12deg); } }
 [dir='rtl'] .wipe.is-run .wipe__panel { animation-name: wipePanelRtl; }
-@keyframes wipePanelRtl { 0%, 45% { transform: translateX(0) skewX(12deg); } 100% { transform: translateX(135%) skewX(12deg); } }
+@keyframes wipePanelRtl { 0%, 30% { transform: translateX(0) skewX(12deg); } 100% { transform: translateX(135%) skewX(12deg); } }
 [dir='rtl'] .wipe__panel { transform: skewX(12deg); }
 .wipe__mark { position: relative; display: grid; justify-items: center; gap: 22px; }
 .wipe__mark svg { width: 84px; height: 84px; overflow: visible; }
 .wipe__mark path { transform-box: fill-box; transform-origin: center; opacity: 0; }
-.wipe.is-run .wipe__mark .c1 { animation: capSlide 0.24s var(--ease) 0s forwards; }
-.wipe.is-run .wipe__mark .c2 { animation: capSlide 0.24s var(--ease) 0.04s forwards; }
-.wipe.is-run .wipe__mark .c3 { animation: capSlide 0.24s var(--ease) 0.08s forwards; }
-.wipe.is-run .wipe__mark .c4 { animation: dotPop 0.22s cubic-bezier(0.34, 1.56, 0.64, 1) 0.12s forwards; }
+.wipe.is-run .wipe__mark .c1 { animation: capSlide 0.14s var(--ease) 0s forwards; }
+.wipe.is-run .wipe__mark .c2 { animation: capSlide 0.14s var(--ease) 0.03s forwards; }
+.wipe.is-run .wipe__mark .c3 { animation: capSlide 0.14s var(--ease) 0.06s forwards; }
+.wipe.is-run .wipe__mark .c4 { animation: dotPop 0.14s cubic-bezier(0.34, 1.56, 0.64, 1) 0.08s forwards; }
 @keyframes capSlide { from { opacity: 0; transform: translate(-22px, 22px); } to { opacity: 1; transform: none; } }
 @keyframes dotPop { from { opacity: 0; transform: scale(0); } to { opacity: 1; transform: scale(1); } }
 .wipe__bar { width: 96px; height: 4px; border-radius: 4px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
 .wipe__bar i { display: block; height: 100%; width: 100%; background: var(--signal-yellow); border-radius: 4px; transform: scaleX(0); transform-origin: left; }
 [dir='rtl'] .wipe__bar i { transform-origin: right; }
-.wipe.is-run .wipe__bar i { animation: barGrow 0.3s var(--ease) 0s forwards; }
+.wipe.is-run .wipe__bar i { animation: barGrow 0.18s var(--ease) 0s forwards; }
 @keyframes barGrow { to { transform: scaleX(1); } }
-.wipe.is-run .wipe__mark { animation: markOut 0.62s var(--ease) forwards; }
-@keyframes markOut { 0%, 42% { opacity: 1; transform: none; } 58%, 100% { opacity: 0; transform: translateY(-10px) scale(0.96); } }
+.wipe.is-run .wipe__mark { animation: markOut 0.42s var(--ease) forwards; }
+@keyframes markOut { 0%, 30% { opacity: 1; transform: none; } 48%, 100% { opacity: 0; transform: translateY(-10px) scale(0.96); } }
 
 /* loader */
 .loader { min-height: 70vh; display: grid; place-items: center; }
