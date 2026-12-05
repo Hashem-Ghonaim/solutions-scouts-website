@@ -19,7 +19,7 @@ export default async function WorkPage({ params }: P) {
       <section className="section section--light cut-top">
         <div className="container">
           <WorkFilter labels={m.work.filters}>
-            {m.work.projects.map((p, i) => <ProjectCard key={p.slug} p={p} locale={locale} cta={m.common.viewCase} i={i} />)}
+            {m.work.projects.map((p, i) => <ProjectCard key={p.slug} p={p} locale={locale} cta={m.common.viewCase} live={m.work.case.live} i={i % 2} />)}
             <YoursCard locale={locale} y={m.work.yours} i={2} />
           </WorkFilter>
         </div>

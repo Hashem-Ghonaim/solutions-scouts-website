@@ -39,3 +39,6 @@ export const serviceSlugs = ['websites', 'systems', 'care'] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
 export const staticPaths = ['', '/services', ...serviceSlugs.map((s) => `/services/${s}`), '/work', '/process', '/about', '/contact', '/privacy'];
+
+/** Prefix a /public path with the base path (needed for the GitHub Pages preview). */
+export const asset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH || ''}${path}`;

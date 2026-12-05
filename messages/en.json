@@ -318,7 +318,7 @@
   "work": {
     "eyebrow": "Work",
     "title": "Selected work",
-    "lead": "A few things we've scouted and built. Client names are shared only with permission.",
+    "lead": "Systems, stores and websites we've scouted, designed and built for real businesses.",
     "filters": {
       "all": "All",
       "websites": "Websites",
@@ -333,50 +333,283 @@
     },
     "projects": [
       {
-        "slug": "cafe-pos-system",
+        "slug": "capitano-4-brothers",
         "category": "systems",
-        "tag": "Business system",
-        "title": "Café and cashier management system",
-        "outcome": "POS, orders, inventory and reports in one system the whole team uses every day.",
-        "challenge": "A busy café was running orders on paper, stock in a spreadsheet and daily totals in someone's head. Shifts didn't add up and nobody knew what was really selling.",
-        "scouted": "We spent time on the floor during rush hour, mapped how an order moves from the counter to the kitchen to the cash drawer, and listed every report the owner checked by hand.",
-        "built": "A touch-first cashier screen, live order tickets, ingredient-level inventory that deducts with every sale, shift open and close, and an owner dashboard with daily and weekly reports.",
-        "result": "One system for the whole team. Result metrics to be confirmed with the client before publishing.",
+        "url": "",
+        "cover": "/work/capitano-4-brothers/cover.webp",
+        "logo": "/work/logos/capitano-4-brothers.webp",
+        "logoDark": false,
+        "gallery": [],
         "stack": [
-          "Next.js",
-          "TypeScript",
-          "Supabase",
+          "Python · Flask",
           "PostgreSQL",
-          "Tailwind"
+          "Render · Vercel",
+          "PWA"
+        ],
+        "tag": "Clothing ERP",
+        "title": "Capitano & 4 Brothers",
+        "outcome": "A complete operating system for clothing factories and stores, from the cutting table to the courier's cash.",
+        "features": [
+          "POS, invoices, returns and barcode label printing",
+          "Product and pattern tracking through production",
+          "Shipping companies with daily COD reports",
+          "Installments, treasury, expenses and transfers",
+          "Partners and owners settlement reports",
+          "HR: attendance, payroll and payslips",
+          "Branches, audit log, recycle bin and daily backups"
         ]
       },
       {
-        "slug": "medical-device-reference",
-        "category": "apps",
-        "tag": "Web app",
-        "title": "Medical device reference web app",
-        "outcome": "A searchable device and accessory reference for sales and field teams.",
-        "challenge": "Sales and field teams were digging through PDFs and chat threads to answer one question: which accessory fits which device?",
-        "scouted": "We interviewed reps about the questions they get from clients, and found that three filters answered almost every one of them.",
-        "built": "A fast, mobile-first reference app with instant search, device and accessory relationships, compatibility filters, and an admin panel to keep the catalog current.",
-        "result": "Answers in seconds instead of minutes. Result metrics to be confirmed with the client before publishing.",
+        "slug": "caturra-coffee",
+        "category": "websites",
+        "url": "",
+        "cover": "/work/caturra-coffee/cover.webp",
+        "logo": "/work/logos/caturra-coffee.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/caturra-coffee/photo-1.webp",
+          "/work/caturra-coffee/photo-2.webp",
+          "/work/caturra-coffee/photo-3.webp"
+        ],
         "stack": [
-          "Next.js",
-          "TypeScript",
+          "React 19 · Vite",
           "Supabase",
+          "Cloudflare Workers",
           "Vercel"
+        ],
+        "tag": "E-commerce",
+        "title": "Caturra Coffee",
+        "outcome": "A premium Arabic storefront for a specialty roaster, selling to coffee lovers at home and to cafés wholesale.",
+        "features": [
+          "Online store for single origins, blends and brewing tools",
+          "B2B wholesale portal for cafés and restaurants",
+          "Gift boxes and an academy section",
+          "QR codes and PDF generation built in",
+          "Arabic SEO and social sharing set up",
+          "Brand identity delivered alongside the store"
+        ]
+      },
+      {
+        "slug": "morphive-hub",
+        "category": "websites",
+        "url": "https://www.morphivehub.com",
+        "cover": "/work/morphive-hub/cover.webp",
+        "logo": "/work/logos/morphive-hub.webp",
+        "logoDark": true,
+        "gallery": [
+          "/work/morphive-hub/mobile.webp"
+        ],
+        "stack": [
+          "Arabic & English",
+          "SEO",
+          "Lead funnel"
+        ],
+        "tag": "Marketing agency website",
+        "title": "Morphive Hub",
+        "outcome": "A bilingual site for a marketing agency serving Egypt and the Gulf, built to turn visitors into free-audit bookings.",
+        "features": [
+          "Arabic and English with full right-to-left layouts",
+          "Free \"Morph Audit\" booking funnel",
+          "Services, sectors, work and articles",
+          "Animated hero that stays fast on mobile"
+        ]
+      },
+      {
+        "slug": "iraw",
+        "category": "apps",
+        "url": "",
+        "cover": "/work/iraw/cover.webp",
+        "logo": "/work/logos/iraw.webp",
+        "logoDark": true,
+        "gallery": [
+          "/work/iraw/photo-1.webp",
+          "/work/iraw/photo-2.webp",
+          "/work/iraw/photo-3.webp"
+        ],
+        "stack": [
+          "Next.js · TypeScript",
+          "Supabase",
+          "React Query",
+          "PWA"
+        ],
+        "tag": "Rental platform",
+        "title": "iRAW",
+        "outcome": "A rental platform for cameras, lenses and studio gear: customers book online, the team runs the counter, every unit is tracked.",
+        "features": [
+          "Equipment catalog with live availability",
+          "Bookings and checkout, with \"my bookings\" for customers",
+          "QR codes on every unit and printable contracts",
+          "Counter POS, discounts and assigned units",
+          "Roles and permissions for the whole team",
+          "Bilingual and installable on any phone"
+        ]
+      },
+      {
+        "slug": "dopa-beans",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/dopa-beans/cover.webp",
+        "logo": "/work/logos/dopa-beans.svg",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Node.js 22",
+          "Built-in SQLite",
+          "PostgreSQL",
+          "Cloudflare"
+        ],
+        "tag": "Café POS",
+        "title": "Dopa Beans",
+        "outcome": "A cashier system that runs on the café's own computer and keeps selling even when the internet is down.",
+        "features": [
+          "Local-first: any tablet or laptop on the café Wi-Fi joins instantly",
+          "Live sync between cashier and admin, no refresh needed",
+          "Shifts, returns and drawer expenses at the counter",
+          "PIN login per staff member, stored encrypted",
+          "Self-healing service that restarts itself and starts with the PC",
+          "Online menu link and an optional cloud mode"
+        ]
+      },
+      {
+        "slug": "smart-scan",
+        "category": "apps",
+        "url": "",
+        "cover": "/work/smart-scan/cover.webp",
+        "logo": "/work/logos/smart-scan.webp",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Next.js · TypeScript",
+          "Prisma",
+          "Auth.js",
+          "React Query"
+        ],
+        "tag": "Radiology center system",
+        "title": "Smart Scan",
+        "outcome": "A system for a radiology center that follows every patient from booking to the final report, across branches and devices.",
+        "features": [
+          "Patients with custom fields per center",
+          "Bookings with multiple scans per visit",
+          "Results and reports linked to each exam",
+          "Referring doctors and referral tracking",
+          "Devices with maintenance logs per branch",
+          "Invoices, roles and audit log"
+        ]
+      },
+      {
+        "slug": "fluffy",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/fluffy/cover.webp",
+        "logo": "/work/logos/fluffy.webp",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Python · Flask",
+          "Blueprints",
+          "Daily backups"
+        ],
+        "tag": "POS, recipes & stock",
+        "title": "Fluffy",
+        "outcome": "From the ingredient in the warehouse to the cup on the counter: every sale deducts the real recipe and shows the true cost.",
+        "features": [
+          "Smart products built from ingredient recipes",
+          "Multi-warehouse stock, transfers, waste and adjustments",
+          "Shift reports and daily Z reports",
+          "Offers, gift cards and pricing tools",
+          "CRM and marketing dashboards",
+          "Finance, HR and security dashboards"
+        ]
+      },
+      {
+        "slug": "asp-clothing",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/asp-clothing/cover.webp",
+        "logo": "",
+        "logoDark": true,
+        "gallery": [
+          "/work/asp-clothing/photo-1.webp"
+        ],
+        "stack": [
+          "React 19",
+          "Node.js · Express",
+          "MongoDB"
+        ],
+        "tag": "Store + POS + API",
+        "title": "ASP Clothing",
+        "outcome": "One platform for a clothing brand: the shop counter and the online store share the same stock and customers.",
+        "features": [
+          "Online store for customers, built in React",
+          "POS and admin with barcode search and low-stock alerts",
+          "Customers, debts and suppliers with payment history",
+          "Sales and purchases that move stock automatically",
+          "Sizes and colours with one stock for stores and online"
+        ]
+      },
+      {
+        "slug": "art-city",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/art-city/cover.webp",
+        "logo": "/work/logos/art-city.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/art-city/dashboard.webp",
+          "/work/art-city/chat.webp"
+        ],
+        "stack": [
+          "Python",
+          "Real-time chat",
+          "RBAC",
+          "PWA"
+        ],
+        "tag": "Workshop OS",
+        "title": "Art City",
+        "outcome": "An Arabic operating system for a creative production workshop, from a new idea to a delivered order, with the team talking inside it.",
+        "features": [
+          "Order lifecycle with priorities, owners and full history",
+          "Finance: income, expenses and internal transfers",
+          "Custody tracking and a live account auditor",
+          "Customer loyalty points by spend",
+          "HR: attendance, payroll and role permissions",
+          "Team chat with rooms, files and @mentions"
+        ]
+      },
+      {
+        "slug": "mostafa-elbanna",
+        "category": "websites",
+        "url": "https://mostafaelbanna.site",
+        "cover": "/work/mostafa-elbanna/cover.webp",
+        "logo": "/work/logos/mostafa-elbanna.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/mostafa-elbanna/mobile.webp"
+        ],
+        "stack": [
+          "Arabic & English",
+          "SEO",
+          "Content hub"
+        ],
+        "tag": "Personal brand website",
+        "title": "Mostafa Elbanna",
+        "outcome": "A personal brand site for a marketing consultant and lecturer: case studies, courses, videos, articles and tools in one place.",
+        "features": [
+          "Arabic and English",
+          "Case studies and courses",
+          "Videos and articles",
+          "Free marketing tools"
         ]
       }
     ],
     "case": {
-      "challenge": "The challenge",
-      "scouted": "What we scouted",
-      "built": "What we built",
-      "result": "The result",
-      "stack": "Stack",
+      "overview": "Overview",
+      "features": "What we built",
+      "stack": "Built with",
       "gallery": "Gallery",
       "next": "Next project",
-      "permission": "Client name and screenshots will be added after permission is confirmed."
+      "visit": "Visit the live site",
+      "live": "Live"
     }
   },
   "why": {

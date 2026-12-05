@@ -122,7 +122,7 @@ export function Work({ locale, m }: S) {
       </div>
       <div className="carousel" data-carousel>
         <div className="carousel__track" tabIndex={0} role="region" aria-label={m.work.title}>
-          {m.work.projects.map((p, i) => <ProjectCard key={p.slug} p={p} locale={locale} cta={m.common.viewCase} i={i} />)}
+          {m.work.projects.slice(0, 6).map((p, i) => <ProjectCard key={p.slug} p={p} locale={locale} cta={m.common.viewCase} live={m.work.case.live} i={i % 3} />)}
           <YoursCard locale={locale} y={m.work.yours} i={2} />
         </div>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 32, gap: 16, flexWrap: 'wrap' }}>

@@ -318,7 +318,7 @@
   "work": {
     "eyebrow": "شغلنا",
     "title": "من شغلنا",
-    "lead": "حاجات استكشفناها وبنيناها. أسماء العملاء بتتنشر بإذنهم بس.",
+    "lead": "أنظمة ومتاجر ومواقع استكشفناها وصممناها وبنيناها لشركات حقيقية.",
     "filters": {
       "all": "الكل",
       "websites": "مواقع",
@@ -333,50 +333,283 @@
     },
     "projects": [
       {
-        "slug": "cafe-pos-system",
+        "slug": "capitano-4-brothers",
         "category": "systems",
-        "tag": "نظام للشركات",
-        "title": "نظام إدارة كافيه وكاشير",
-        "outcome": "كاشير وطلبات ومخزون وتقارير في نظام واحد الفريق كله بيستخدمه كل يوم.",
-        "challenge": "كافيه زحمة كان شغال بطلبات على الورق، ومخزون على شيت إكسل، وحساب اليوم في دماغ حد. الشيفتات مش بتقفل صح ومحدش عارف إيه اللي بيتباع بجد.",
-        "scouted": "قعدنا في المكان وقت الزحمة، ورسمنا الطلب بيمشي إزاي من الكاشير للمطبخ للدرج، وكتبنا كل تقرير صاحب المكان كان بيحسبه بإيده.",
-        "built": "شاشة كاشير معمولة للمس، تذاكر طلبات لايف، مخزون على مستوى المكونات بيتخصم مع كل بيعة، فتح وقفل الشيفت، وداشبورد لصاحب المكان فيها تقارير يومية وأسبوعية.",
-        "result": "نظام واحد للفريق كله. الأرقام والنتائج هتتأكد مع العميل قبل النشر.",
+        "url": "",
+        "cover": "/work/capitano-4-brothers/cover.webp",
+        "logo": "/work/logos/capitano-4-brothers.webp",
+        "logoDark": false,
+        "gallery": [],
         "stack": [
-          "Next.js",
-          "TypeScript",
-          "Supabase",
+          "Python · Flask",
           "PostgreSQL",
-          "Tailwind"
+          "Render · Vercel",
+          "PWA"
+        ],
+        "tag": "نظام ERP للملابس",
+        "title": "Capitano و ⁦4 Brothers⁩",
+        "outcome": "نظام تشغيل كامل لمصانع ومحلات الملابس، من ترابيزة القص لحد فلوس المندوب.",
+        "features": [
+          "كاشير وفواتير ومرتجعات وطباعة باركود",
+          "تتبع المنتجات والباترونات في الإنتاج",
+          "شركات الشحن بتقارير تحصيل يومية",
+          "الأقساط والخزنة والمصروفات والتحويلات",
+          "تقارير تسوية الشركاء والملاك",
+          "الموارد البشرية: حضور ومرتبات وقسائم مرتب",
+          "فروع وسجل مراجعة وسلة محذوفات وباك أب يومي"
         ]
       },
       {
-        "slug": "medical-device-reference",
-        "category": "apps",
-        "tag": "تطبيق ويب",
-        "title": "تطبيق ويب مرجعي للأجهزة الطبية",
-        "outcome": "مرجع للأجهزة والإكسسوارات بالبحث لفرق المبيعات والفرق الميدانية.",
-        "challenge": "فرق المبيعات والميدان كانوا بيدوروا في ملفات PDF ومحادثات عشان يجاوبوا على سؤال واحد: الإكسسوار ده بيركب على أنهي جهاز؟",
-        "scouted": "عملنا مقابلات مع المندوبين عن الأسئلة اللي العملاء بيسألوها، ولقينا إن تلات فلاتر بيجاوبوا على أغلبها.",
-        "built": "تطبيق مرجعي سريع للموبايل الأول، فيه بحث فوري، وعلاقات بين الأجهزة والإكسسوارات، وفلاتر للتوافق، ولوحة تحكم عشان الكتالوج يفضل محدّث.",
-        "result": "الإجابة في ثواني بدل دقايق. الأرقام والنتائج هتتأكد مع العميل قبل النشر.",
+        "slug": "caturra-coffee",
+        "category": "websites",
+        "url": "",
+        "cover": "/work/caturra-coffee/cover.webp",
+        "logo": "/work/logos/caturra-coffee.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/caturra-coffee/photo-1.webp",
+          "/work/caturra-coffee/photo-2.webp",
+          "/work/caturra-coffee/photo-3.webp"
+        ],
         "stack": [
-          "Next.js",
-          "TypeScript",
+          "React 19 · Vite",
           "Supabase",
+          "Cloudflare Workers",
           "Vercel"
+        ],
+        "tag": "تجارة إلكترونية",
+        "title": "Caturra Coffee",
+        "outcome": "متجر عربي فخم لمحمصة قهوة مختصة، بيبيع لعشاق القهوة في البيت وللكافيهات بالجملة.",
+        "features": [
+          "متجر أونلاين لمحاصيل البن والخلطات وأدوات التحضير",
+          "بوابة جملة B2B للكافيهات والمطاعم",
+          "صناديق هدايا وقسم للأكاديمية",
+          "أكواد QR وملفات PDF جوه النظام",
+          "SEO عربي ومشاركة على السوشيال",
+          "هوية بصرية اتسلّمت مع المتجر"
+        ]
+      },
+      {
+        "slug": "morphive-hub",
+        "category": "websites",
+        "url": "https://www.morphivehub.com",
+        "cover": "/work/morphive-hub/cover.webp",
+        "logo": "/work/logos/morphive-hub.webp",
+        "logoDark": true,
+        "gallery": [
+          "/work/morphive-hub/mobile.webp"
+        ],
+        "stack": [
+          "Arabic & English",
+          "SEO",
+          "Lead funnel"
+        ],
+        "tag": "موقع وكالة تسويق",
+        "title": "Morphive Hub",
+        "outcome": "موقع بلغتين لوكالة تسويق بتخدم مصر والخليج، مبني يحوّل الزوار لحجوزات تقييم مجاني.",
+        "features": [
+          "عربي وإنجليزي باتجاه اليمين لليسار كامل",
+          "مسار حجز \"Morph Audit\" المجاني",
+          "الخدمات والقطاعات والأعمال والمقالات",
+          "هيرو متحرك وسريع على الموبايل"
+        ]
+      },
+      {
+        "slug": "iraw",
+        "category": "apps",
+        "url": "",
+        "cover": "/work/iraw/cover.webp",
+        "logo": "/work/logos/iraw.webp",
+        "logoDark": true,
+        "gallery": [
+          "/work/iraw/photo-1.webp",
+          "/work/iraw/photo-2.webp",
+          "/work/iraw/photo-3.webp"
+        ],
+        "stack": [
+          "Next.js · TypeScript",
+          "Supabase",
+          "React Query",
+          "PWA"
+        ],
+        "tag": "منصة تأجير معدات",
+        "title": "iRAW",
+        "outcome": "منصة تأجير كاميرات وعدسات ومعدات استوديو: العميل بيحجز أونلاين، والفريق بيدير الكاونتر، وكل وحدة متتبعة.",
+        "features": [
+          "كتالوج معدات بالتوافر لحظياً",
+          "حجوزات ودفع وصفحة \"حجوزاتي\" للعميل",
+          "أكواد QR على كل وحدة وعقود مطبوعة",
+          "كاشير للكاونتر وخصومات ووحدات مخصصة",
+          "أدوار وصلاحيات للفريق كله",
+          "بلغتين وقابل للتثبيت على أي موبايل"
+        ]
+      },
+      {
+        "slug": "dopa-beans",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/dopa-beans/cover.webp",
+        "logo": "/work/logos/dopa-beans.svg",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Node.js 22",
+          "Built-in SQLite",
+          "PostgreSQL",
+          "Cloudflare"
+        ],
+        "tag": "كاشير كافيه",
+        "title": "Dopa Beans",
+        "outcome": "نظام كاشير بيشتغل على كمبيوتر الكافيه نفسه، وبيفضل يبيع حتى لو النت قاطع.",
+        "features": [
+          "محلي أولاً: أي تابلت أو لابتوب على واي فاي الكافيه بيدخل على طول",
+          "تزامن لحظي بين الكاشير ولوحة التحكم من غير تحديث",
+          "الورديات والمرتجعات ومصروفات الدرج من الكاشير",
+          "دخول برمز سري لكل موظف ومتخزن مشفّر",
+          "خدمة بتصلّح نفسها وبتقوم تاني لوحدها مع الجهاز",
+          "لينك منيو أونلاين ووضع سحابي اختياري"
+        ]
+      },
+      {
+        "slug": "smart-scan",
+        "category": "apps",
+        "url": "",
+        "cover": "/work/smart-scan/cover.webp",
+        "logo": "/work/logos/smart-scan.webp",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Next.js · TypeScript",
+          "Prisma",
+          "Auth.js",
+          "React Query"
+        ],
+        "tag": "نظام مركز أشعة",
+        "title": "Smart Scan",
+        "outcome": "نظام لمركز أشعة بيتابع كل مريض من الحجز لحد التقرير النهائي، على كل الفروع والأجهزة.",
+        "features": [
+          "المرضى بحقول مخصصة لكل مركز",
+          "حجوزات بأكتر من فحص في الزيارة",
+          "النتائج والتقارير مربوطة بكل فحص",
+          "الأطباء المحوّلين وتتبع الإحالات",
+          "الأجهزة وسجل صيانة لكل فرع",
+          "فواتير وأدوار وسجل مراجعة"
+        ]
+      },
+      {
+        "slug": "fluffy",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/fluffy/cover.webp",
+        "logo": "/work/logos/fluffy.webp",
+        "logoDark": false,
+        "gallery": [],
+        "stack": [
+          "Python · Flask",
+          "Blueprints",
+          "Daily backups"
+        ],
+        "tag": "كاشير ووصفات ومخزون",
+        "title": "Fluffy",
+        "outcome": "من المكوّن في المخزن للكوباية على الكاونتر: كل بيعة بتخصم الوصفة الحقيقية وبتوضح التكلفة الفعلية.",
+        "features": [
+          "منتجات ذكية مبنية على وصفات المكونات",
+          "مخازن متعددة وتحويلات وهالك وتسويات",
+          "تقارير الورديات وتقرير Z اليومي",
+          "عروض وكروت هدايا وأدوات تسعير",
+          "CRM وتسويق بلوحات متابعة",
+          "مالية وموارد بشرية وأمان بلوحات متابعة"
+        ]
+      },
+      {
+        "slug": "asp-clothing",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/asp-clothing/cover.webp",
+        "logo": "",
+        "logoDark": true,
+        "gallery": [
+          "/work/asp-clothing/photo-1.webp"
+        ],
+        "stack": [
+          "React 19",
+          "Node.js · Express",
+          "MongoDB"
+        ],
+        "tag": "متجر + كاشير + API",
+        "title": "ASP Clothing",
+        "outcome": "منصة واحدة لبراند ملابس: الكاونتر والمتجر الأونلاين بيشتغلوا على نفس المخزون والعملاء.",
+        "features": [
+          "متجر أونلاين للعملاء مبني بـ React",
+          "كاشير ولوحة تحكم ببحث الباركود وتنبيهات النواقص",
+          "العملاء والمديونيات والموردين بسجل الدفعات",
+          "مبيعات ومشتريات بتحرك المخزون أوتوماتيك",
+          "منتجات بالمقاسات والألوان ومخزون موحّد للفروع والأونلاين"
+        ]
+      },
+      {
+        "slug": "art-city",
+        "category": "systems",
+        "url": "",
+        "cover": "/work/art-city/cover.webp",
+        "logo": "/work/logos/art-city.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/art-city/dashboard.webp",
+          "/work/art-city/chat.webp"
+        ],
+        "stack": [
+          "Python",
+          "Real-time chat",
+          "RBAC",
+          "PWA"
+        ],
+        "tag": "نظام تشغيل ورشة",
+        "title": "Art City",
+        "outcome": "نظام تشغيل عربي لورشة إنتاج إبداعية، من فكرة جديدة لحد طلب اتسلّم، والفريق بيتكلم جواه.",
+        "features": [
+          "دورة حياة الطلب بالأولويات والمسؤولين وسجل كامل",
+          "المالية: وارد وصادر وتحويلات داخلية",
+          "تتبع العُهد ومدقق حسابات لحظي",
+          "نقاط ولاء للعملاء حسب حجم التعامل",
+          "الموارد البشرية: حضور ومرتبات وصلاحيات",
+          "شات للفريق بغرف وملفات وإشارات @"
+        ]
+      },
+      {
+        "slug": "mostafa-elbanna",
+        "category": "websites",
+        "url": "https://mostafaelbanna.site",
+        "cover": "/work/mostafa-elbanna/cover.webp",
+        "logo": "/work/logos/mostafa-elbanna.webp",
+        "logoDark": false,
+        "gallery": [
+          "/work/mostafa-elbanna/mobile.webp"
+        ],
+        "stack": [
+          "Arabic & English",
+          "SEO",
+          "Content hub"
+        ],
+        "tag": "موقع براند شخصي",
+        "title": "مصطفى البنا",
+        "outcome": "موقع براند شخصي لاستشاري تسويق ومحاضر: دراسات حالة وكورسات وفيديوهات ومقالات وأدوات في مكان واحد.",
+        "features": [
+          "عربي وإنجليزي",
+          "دراسات حالة وكورسات",
+          "فيديوهات ومقالات",
+          "أدوات تسويق مجانية"
         ]
       }
     ],
     "case": {
-      "challenge": "التحدي",
-      "scouted": "استكشفنا إيه",
-      "built": "بنينا إيه",
-      "result": "النتيجة",
-      "stack": "التقنيات",
+      "overview": "نظرة عامة",
+      "features": "بنينا إيه",
+      "stack": "اتبنى بـ",
       "gallery": "صور",
       "next": "المشروع اللي بعده",
-      "permission": "اسم العميل والصور هيتضافوا بعد تأكيد الإذن."
+      "visit": "زور الموقع اللايف",
+      "live": "لايف"
     }
   },
   "why": {

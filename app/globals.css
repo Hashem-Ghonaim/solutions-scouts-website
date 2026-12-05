@@ -844,5 +844,25 @@ html[lang='ar'] .hero__title { font-size: clamp(2.4rem, 5vw, 4.6rem); }
     grid-auto-columns: calc((100% - 2 * var(--gutter)) / 3);
     cursor: default;
   }
-  .carousel__ctrl { display: none; }
 }
+
+/* ---------- real project media ---------- */
+.pcard__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.8s var(--ease); }
+.pcard:hover .pcard__img { transform: scale(1.04); }
+.pcard__live { position: absolute; top: 14px; inset-inline-end: 14px; display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 99px; background: rgba(17, 26, 45, 0.85); color: #fff; font-size: 0.8125rem; font-weight: 600; }
+.pcard__live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #3ddc84; }
+.pcard__meta { justify-content: flex-start; gap: 12px; }
+.plogo { flex: none; display: grid; place-items: center; border-radius: 12px; overflow: hidden; background: var(--concrete-100); border: 1px solid #e3e6ec; color: var(--urban-navy); }
+.plogo img { width: 84%; height: 84%; object-fit: contain; }
+.plogo--dark { background: #111; border-color: #111; color: var(--signal-yellow); }
+.case-hero-meta { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.case-hero-meta .plogo { border-radius: 16px; }
+.case-cover { max-width: 1120px; margin-inline: auto; border-radius: 20px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(25, 40, 71, 0.45); background: var(--urban-navy); }
+.case-cover img { width: 100%; display: block; }
+.case-body { display: grid; gap: 48px; margin-top: clamp(56px, 8vw, 112px); }
+@media (min-width: 900px) { .case-body { grid-template-columns: 1.2fr 1fr; gap: 80px; } }
+.case-overview { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.6; color: var(--urban-navy); font-weight: 500; }
+.case-gallery { display: grid; gap: var(--gutter); }
+@media (min-width: 760px) { .case-gallery--2 { grid-template-columns: 1fr 1fr; } .case-gallery--3 { grid-template-columns: 1.6fr 1fr 1fr; } }
+.case-shot { border-radius: var(--r-card); overflow: hidden; background: #fff; box-shadow: var(--shadow-light); }
+.case-shot img { width: 100%; height: 100%; object-fit: cover; display: block; max-height: 620px; }

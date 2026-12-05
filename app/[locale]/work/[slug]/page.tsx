@@ -2,11 +2,11 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getMessages, locales, type Locale } from '@/lib/i18n';
 import { buildMetadata, breadcrumbLd } from '@/lib/seo';
-import { site } from '@/lib/site';
+import { asset, site } from '@/lib/site';
 import { JsonLd, PageHero } from '@/components/ui';
 import { FinalCta } from '@/components/sections/Home';
-import { ProjectMock } from '@/components/Mockups';
-import { Arrow } from '@/components/Icons';
+import { ProjectLogo } from '@/components/ProjectCard';
+import { Arrow, Check } from '@/components/Icons';
 
 type P = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -34,33 +34,42 @@ export default async function CaseStudy({ params }: P) {
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: m.nav.home, url: `${site.url}/${locale}` }, { name: m.nav.work, url: `${site.url}/${locale}/work` }, { name: p.title, url: `${site.url}/${locale}/work/${slug}` }])} />
-      <PageHero eyebrow={p.tag} title={p.title} lead={p.outcome} crumbs={[{ href: `/${locale}`, label: m.nav.home }, { href: `/${locale}/work`, label: m.nav.work }, { label: p.title }]} />
+      <PageHero eyebrow={p.tag} title={p.title} lead={p.outcome} crumbs={[{ href: `/${locale}`, label: m.nav.home }, { href: `/${locale}/work`, label: m.nav.work }, { label: p.title }]}>
+        <div className="fade-in case-hero-meta" style={{ ['--d' as string]: '0.7s' }}>
+          <ProjectLogo p={p} size={64} />
+          {p.url ? <a className="btn" href={p.url} target="_blank" rel="noopener noreferrer">{c.visit}<Arrow size={18} /></a> : null}
+        </div>
+      </PageHero>
+
       <section className="section section--light" style={{ paddingTop: 0 }}>
         <div className="container case-media" data-reveal>
-          <ProjectMock slug={p.slug} large />
+          <div className="case-cover"><img src={asset(p.cover)} alt={p.title} /></div>
         </div>
-        <div className="container" style={{ marginTop: 'clamp(56px,8vw,112px)', display: 'grid', gap: 56 }}>
-          <p className="notice" data-reveal>{c.permission}</p>
-          <div className="case-grid">
-            {(['challenge', 'scouted', 'built', 'result'] as const).map((k, i) => (
-              <div className="case-item" key={k} data-reveal style={{ ['--i' as string]: i % 2 }}>
-                <h2>{c[k]}</h2>
-                <p>{p[k]}</p>
-              </div>
-            ))}
-          </div>
+        <div className="container case-body">
           <div data-reveal>
-            <h2 className="h3-label">{c.stack}</h2>
-            <ul style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>{p.stack.map((s) => <li className="tag" key={s}>{s}</li>)}</ul>
+            <h2 className="h3-label">{c.features}</h2>
+            <ul className="checklist">{p.features.map((x) => <li key={x}><span className="ck"><Check /></span>{x}</li>)}</ul>
           </div>
-          <div data-reveal>
+          <div data-reveal style={{ ['--i' as string]: 1, display: 'grid', gap: 28, alignContent: 'start' }}>
+            <div>
+              <h2 className="h3-label">{c.overview}</h2>
+              <p className="case-overview">{p.outcome}</p>
+            </div>
+            <div>
+              <h2 className="h3-label">{c.stack}</h2>
+              <ul style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>{p.stack.map((s) => <li className="tag" key={s}>{s}</li>)}</ul>
+            </div>
+            {p.url ? <a className="link-ghost" href={p.url} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--urban-navy)' }}><span className="ltr">{p.url.replace(/^https?:\/\/(www\.)?/, '')}</span><Arrow size={16} /></a> : null}
+          </div>
+        </div>
+        {p.gallery.length ? (
+          <div className="container" style={{ marginTop: 'clamp(48px,7vw,96px)' }} data-reveal>
             <h2 className="h3-label">{c.gallery}</h2>
-            <div className="gallery">
-              <div className="gallery__ph">{m.common.placeholderShot}</div>
-              <div className="gallery__ph">{m.common.placeholderShot}</div>
+            <div className={`case-gallery case-gallery--${Math.min(p.gallery.length, 3)}`}>
+              {p.gallery.map((g) => <div className="case-shot" key={g}><img src={asset(g)} alt={p.title} loading="lazy" /></div>)}
             </div>
           </div>
-        </div>
+        ) : null}
       </section>
       <section className="section section--deep" style={{ paddingBlock: 0 }}>
         <div className="container">
