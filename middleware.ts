@@ -6,9 +6,8 @@ const COOKIE = 'NEXT_LOCALE';
 function detect(req: NextRequest): string {
   const fromCookie = req.cookies.get(COOKIE)?.value;
   if (fromCookie && locales.includes(fromCookie)) return fromCookie;
-  const accept = req.headers.get('accept-language') || '';
-  const primary = accept.split(',')[0]?.trim().toLowerCase() || '';
-  return primary.startsWith('ar') ? 'ar' : 'en';
+  // First visit always opens in English; the visitor's own choice (cookie) wins after that.
+  return 'en';
 }
 
 export function middleware(req: NextRequest) {
