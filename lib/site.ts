@@ -9,7 +9,7 @@ export const site = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@solutionsscouts.com',
   // WhatsApp in international format, digits only (used in wa.me links)
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '201036623265',
-  whatsappDisplay: '+20 10 36623265',
+  whatsappDisplay: '+20 10 3662 3265',
   address: {
     en: process.env.NEXT_PUBLIC_ADDRESS_EN || 'Egypt',
     ar: process.env.NEXT_PUBLIC_ADDRESS_AR || 'مصر',

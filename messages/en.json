@@ -136,10 +136,10 @@
         "title": "Websites",
         "body": "Fast, premium websites for brands and businesses. Marketing sites, portfolios, landing pages, and online stores, designed to convert and built to last.",
         "tags": [
-          "Next.js",
-          "CMS",
+          "Arabic & English",
+          "Fast on mobile",
           "SEO",
-          "Bilingual"
+          "Easy to update"
         ]
       },
       {
@@ -156,11 +156,11 @@
       {
         "slug": "systems",
         "title": "Web apps and integrations",
-        "body": "Web apps, client portals, and integrations between the tools you already use. Secure, scalable, and easy to hand over.",
+        "body": "Web apps, client portals, and integrations between the tools you already use. Secure, scalable and easy for your team to use.",
         "tags": [
-          "Supabase",
-          "APIs",
-          "Auth",
+          "Bookings",
+          "Client portals",
+          "Integrations",
           "Automation"
         ]
       }
@@ -340,12 +340,6 @@
         "logo": "/work/logos/capitano-4-brothers.webp",
         "logoDark": false,
         "gallery": [],
-        "stack": [
-          "Python · Flask",
-          "PostgreSQL",
-          "Render · Vercel",
-          "PWA"
-        ],
         "tag": "Clothing ERP",
         "title": "Capitano & 4 Brothers",
         "outcome": "A complete operating system for clothing factories and stores, from the cutting table to the courier's cash.",
@@ -357,7 +351,8 @@
           "Partners and owners settlement reports",
           "HR: attendance, payroll and payslips",
           "Branches, audit log, recycle bin and daily backups"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "caturra-coffee",
@@ -371,12 +366,6 @@
           "/work/caturra-coffee/photo-2.webp",
           "/work/caturra-coffee/photo-3.webp"
         ],
-        "stack": [
-          "React 19 · Vite",
-          "Supabase",
-          "Cloudflare Workers",
-          "Vercel"
-        ],
         "tag": "E-commerce",
         "title": "Caturra Coffee",
         "outcome": "A premium Arabic storefront for a specialty roaster, selling to coffee lovers at home and to cafés wholesale.",
@@ -387,7 +376,8 @@
           "QR codes and PDF generation built in",
           "Arabic SEO and social sharing set up",
           "Brand identity delivered alongside the store"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "morphive-hub",
@@ -401,12 +391,7 @@
           "/work/morphive-hub/services.webp",
           "/work/morphive-hub/mobile.webp"
         ],
-        "stack": [
-          "Arabic & English",
-          "SEO",
-          "Lead funnel"
-        ],
-        "tag": "Marketing agency website",
+        "tag": "Our group · marketing agency website",
         "title": "Morphive Hub",
         "outcome": "A bilingual site for a marketing agency serving Egypt and the Gulf, built to turn visitors into free-audit bookings.",
         "features": [
@@ -414,7 +399,8 @@
           "Free \"Morph Audit\" booking funnel",
           "Services, sectors, work and articles",
           "Animated hero that stays fast on mobile"
-        ]
+        ],
+        "illustrative": false
       },
       {
         "slug": "iraw",
@@ -428,12 +414,6 @@
           "/work/iraw/photo-2.webp",
           "/work/iraw/photo-3.webp"
         ],
-        "stack": [
-          "Next.js · TypeScript",
-          "Supabase",
-          "React Query",
-          "PWA"
-        ],
         "tag": "Rental platform",
         "title": "iRAW",
         "outcome": "A rental platform for cameras, lenses and studio gear: customers book online, the team runs the counter, every unit is tracked.",
@@ -444,7 +424,8 @@
           "Counter POS, discounts and assigned units",
           "Roles and permissions for the whole team",
           "Bilingual and installable on any phone"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "dopa-beans",
@@ -454,12 +435,6 @@
         "logo": "/work/logos/dopa-beans.svg",
         "logoDark": false,
         "gallery": [],
-        "stack": [
-          "Node.js 22",
-          "Built-in SQLite",
-          "PostgreSQL",
-          "Cloudflare"
-        ],
         "tag": "Café POS",
         "title": "Dopa Beans",
         "outcome": "A cashier system that runs on the café's own computer and keeps selling even when the internet is down.",
@@ -470,7 +445,8 @@
           "PIN login per staff member, stored encrypted",
           "Self-healing service that restarts itself and starts with the PC",
           "Online menu link and an optional cloud mode"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "smart-scan",
@@ -480,12 +456,6 @@
         "logo": "/work/logos/smart-scan.webp",
         "logoDark": false,
         "gallery": [],
-        "stack": [
-          "Next.js · TypeScript",
-          "Prisma",
-          "Auth.js",
-          "React Query"
-        ],
         "tag": "Radiology center system",
         "title": "Smart Scan",
         "outcome": "A system for a radiology center that follows every patient from booking to the final report, across branches and devices.",
@@ -496,7 +466,8 @@
           "Referring doctors and referral tracking",
           "Devices with maintenance logs per branch",
           "Invoices, roles and audit log"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "fluffy",
@@ -506,11 +477,6 @@
         "logo": "/work/logos/fluffy.webp",
         "logoDark": false,
         "gallery": [],
-        "stack": [
-          "Python · Flask",
-          "Blueprints",
-          "Daily backups"
-        ],
         "tag": "POS, recipes & stock",
         "title": "Fluffy",
         "outcome": "From the ingredient in the warehouse to the cup on the counter: every sale deducts the real recipe and shows the true cost.",
@@ -521,33 +487,30 @@
           "Offers, gift cards and pricing tools",
           "CRM and marketing dashboards",
           "Finance, HR and security dashboards"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "asp-clothing",
         "category": "systems",
         "url": "",
         "cover": "/work/asp-clothing/cover.webp",
-        "logo": "",
-        "logoDark": true,
+        "logo": "/work/logos/asp-clothing.svg",
+        "logoDark": false,
         "gallery": [
           "/work/asp-clothing/photo-1.webp"
-        ],
-        "stack": [
-          "React 19",
-          "Node.js · Express",
-          "MongoDB"
         ],
         "tag": "Store + POS + API",
         "title": "ASP Clothing",
         "outcome": "One platform for a clothing brand: the shop counter and the online store share the same stock and customers.",
         "features": [
-          "Online store for customers, built in React",
+          "Online store for customers, fast on any phone",
           "POS and admin with barcode search and low-stock alerts",
           "Customers, debts and suppliers with payment history",
           "Sales and purchases that move stock automatically",
           "Sizes and colours with one stock for stores and online"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "art-city",
@@ -556,16 +519,7 @@
         "cover": "/work/art-city/cover.webp",
         "logo": "/work/logos/art-city.webp",
         "logoDark": false,
-        "gallery": [
-          "/work/art-city/dashboard.webp",
-          "/work/art-city/chat.webp"
-        ],
-        "stack": [
-          "Python",
-          "Real-time chat",
-          "RBAC",
-          "PWA"
-        ],
+        "gallery": [],
         "tag": "Workshop OS",
         "title": "Art City",
         "outcome": "An Arabic operating system for a creative production workshop, from a new idea to a delivered order, with the team talking inside it.",
@@ -576,7 +530,8 @@
           "Customer loyalty points by spend",
           "HR: attendance, payroll and role permissions",
           "Team chat with rooms, files and @mentions"
-        ]
+        ],
+        "illustrative": true
       },
       {
         "slug": "mostafa-elbanna",
@@ -590,11 +545,6 @@
           "/work/mostafa-elbanna/case-studies.webp",
           "/work/mostafa-elbanna/mobile.webp"
         ],
-        "stack": [
-          "Arabic & English",
-          "SEO",
-          "Content hub"
-        ],
         "tag": "Personal brand website",
         "title": "Mostafa Elbanna",
         "outcome": "A personal brand site for a marketing consultant and lecturer: case studies, courses, videos, articles and tools in one place.",
@@ -603,7 +553,8 @@
           "Case studies and courses",
           "Videos and articles",
           "Free marketing tools"
-        ]
+        ],
+        "illustrative": false
       }
     ],
     "case": {
@@ -613,7 +564,8 @@
       "gallery": "Gallery",
       "next": "Next project",
       "visit": "Visit the live site",
-      "live": "Live"
+      "live": "Live",
+      "illustrative": "Illustrative screens with sample data."
     }
   },
   "why": {
@@ -630,18 +582,18 @@
   "marquee": {
     "label": "Capabilities",
     "items": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Supabase",
-      "PostgreSQL",
-      "Tailwind",
-      "Vercel",
-      "REST APIs",
-      "Arabic RTL",
-      "SEO",
-      "Analytics",
-      "Payments"
+      "POS",
+      "ERP",
+      "Inventory",
+      "Online stores",
+      "Bookings",
+      "Dashboards",
+      "Arabic & English",
+      "Works offline",
+      "Shipping & COD",
+      "Installments",
+      "QR menus",
+      "WhatsApp"
     ]
   },
   "stats": {
@@ -685,10 +637,6 @@
       {
         "q": "Do you work in Arabic and English?",
         "a": "Yes. Both languages are built in from day one, including full RTL layouts."
-      },
-      {
-        "q": "Who owns the code?",
-        "a": "You do. Source code and accounts are handed over at the end."
       },
       {
         "q": "Do you provide hosting and support?",
@@ -744,7 +692,7 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's scout your project.",
-    "lead": "Tell us what you need. A real person replies within one business day.",
+    "lead": "Tell us what you need. A real person replies right away.",
     "modalTitle": "Start a project",
     "fields": {
       "name": "Your name",
@@ -781,7 +729,7 @@
     ],
     "submit": "Send project brief",
     "sending": "Sending",
-    "success": "Thanks. We'll reply within one business day.",
+    "success": "Thanks. We'll get back to you right away.",
     "successSub": "A copy of what you sent is on its way to your inbox.",
     "again": "Send another",
     "error": "Something went wrong. Please try again or reach us on WhatsApp.",
@@ -811,7 +759,7 @@
     "contact": "Contact",
     "social": "Follow",
     "privacy": "Privacy",
-    "copyright": "© 2026 Solutions Scouts. A Morphive company.",
+    "copyright": "© 2026 Solutions Scouts. Part of the Morphive group.",
     "backTop": "Back to top"
   },
   "privacy": {

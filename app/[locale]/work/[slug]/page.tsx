@@ -44,6 +44,7 @@ export default async function CaseStudy({ params }: P) {
       <section className="section section--light cut-top">
         <div className="container case-media" data-reveal>
           <div className="case-cover">{p.url ? <div className="case-cover__bar"><i /><i /><i /></div> : null}<img src={asset(p.cover)} alt={p.title} /></div>
+          {p.illustrative ? <p className="case-note">{c.illustrative}</p> : null}
         </div>
         <div className="container case-body">
           <div data-reveal>
@@ -54,10 +55,6 @@ export default async function CaseStudy({ params }: P) {
             <div>
               <h2 className="h3-label">{c.overview}</h2>
               <p className="case-overview">{p.outcome}</p>
-            </div>
-            <div>
-              <h2 className="h3-label">{c.stack}</h2>
-              <ul style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>{p.stack.map((s) => <li className="tag" key={s}>{s}</li>)}</ul>
             </div>
             {p.url ? <a className="link-ghost" href={p.url} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--urban-navy)' }}><span className="ltr">{p.url.replace(/^https?:\/\/(www\.)?/, '')}</span><Arrow size={16} /></a> : null}
           </div>
