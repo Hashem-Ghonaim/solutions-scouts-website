@@ -7,11 +7,11 @@
     },
     "services": {
       "title": "Services | Solutions Scouts",
-      "description": "Websites, custom business systems, web apps, and launch and support. Designed and engineered under one roof."
+      "description": "Websites, custom business systems, web apps, hosting and support. One team from start to finish."
     },
     "websites": {
       "title": "Website Design and Development | Solutions Scouts",
-      "description": "Fast, bilingual, premium websites for brands and businesses: marketing sites, landing pages, portfolios and online stores."
+      "description": "Fast websites in Arabic and English for brands and businesses: company sites, campaign pages, showcases and online stores."
     },
     "systems": {
       "title": "Custom Business Systems and Web Apps | Solutions Scouts",
@@ -23,15 +23,15 @@
     },
     "work": {
       "title": "Selected Work | Solutions Scouts",
-      "description": "Websites, systems and web apps we have scouted, designed and built."
+      "description": "Websites, systems and web apps we have built for real businesses."
     },
     "process": {
       "title": "How We Work | Solutions Scouts",
-      "description": "Scout. Plan. Build. Launch. A clear process with working demos every week and no disappearing on go-live day."
+      "description": "Scout. Plan. Build. Launch. Clear steps, a working demo every week, and we don't hand over and walk away."
     },
     "about": {
       "title": "About | Solutions Scouts",
-      "description": "Solutions Scouts is a product-minded build studio for websites, business systems and web apps."
+      "description": "Solutions Scouts builds websites, business systems and web apps, and always starts by understanding your business."
     },
     "contact": {
       "title": "Start a Project | Solutions Scouts",
@@ -83,7 +83,7 @@
   },
   "hero": {
     "eyebrow": "Websites and systems, built right",
-    "sub": "We design and build premium websites and business systems for companies that want things that work, look the part, and go live fast.",
+    "sub": "We build websites and business systems for companies: good-looking, reliable, and ready fast.",
     "cta1": "Start a project",
     "cta2": "See our work",
     "trust": [
@@ -129,12 +129,12 @@
   "services": {
     "eyebrow": "Services",
     "title": "What we build",
-    "lead": "Three ways we help. One team that designs, engineers and stays with you after launch.",
+    "lead": "Three things we do, with one team handling it all: design, build, and support after launch.",
     "items": [
       {
         "slug": "websites",
         "title": "Websites",
-        "body": "Fast, premium websites for brands and businesses. Marketing sites, portfolios, landing pages, and online stores, designed to convert and built to last.",
+        "body": "Websites for companies and brands, online stores and campaign pages. Fast on mobile, and made to turn visitors into customers.",
         "tags": [
           "Arabic & English",
           "Fast on mobile",
@@ -168,24 +168,24 @@
   },
   "servicesPage": {
     "eyebrow": "Services",
-    "title": "Everything it takes to go live, and stay live.",
-    "lead": "From the first discovery call to the monthly support plan, design and engineering happen under one roof.",
+    "title": "Everything your project needs, from first idea to launch, and after.",
+    "lead": "From the first call to monthly support, one team is with you at every step.",
     "includes": "What's included",
     "explore": "Explore",
     "blocks": [
       {
         "slug": "websites",
         "title": "Websites",
-        "short": "Marketing sites, landing pages, portfolios and online stores.",
-        "body": "Fast, premium websites for brands and businesses. Designed to convert visitors into clients, engineered to load fast on any phone, and bilingual from day one.",
+        "short": "Company sites, online stores, campaign pages and showcases.",
+        "body": "Websites that load fast on any phone, in Arabic and English from day one, and are made to get visitors to contact you.",
         "includes": [
-          "UX and UI design",
-          "Responsive build",
-          "CMS",
-          "Bilingual setup",
-          "SEO foundation",
-          "Analytics",
-          "Speed budget"
+          "Design",
+          "Fits every screen",
+          "Edit your content yourself",
+          "Arabic and English",
+          "Ready for Google (SEO)",
+          "Visitor stats",
+          "Fast loading"
         ]
       },
       {
@@ -194,12 +194,12 @@
         "short": "POS, inventory, bookings, dashboards, portals and integrations.",
         "body": "Custom systems that run the daily work, built around how your team really works. Plus web apps, client portals and integrations between the tools you already use.",
         "includes": [
-          "Workflow discovery",
-          "Database design",
-          "Roles and permissions",
-          "Dashboards and reports",
-          "Data import",
-          "Training",
+          "Learning how you work",
+          "Organising your data",
+          "Permissions for each staff member",
+          "Reports and dashboards",
+          "Moving your old data in",
+          "Team training",
           "Support"
         ]
       },
@@ -207,22 +207,22 @@
         "slug": "care",
         "title": "Launch, hosting and support",
         "short": "Hosting, domains, monitoring, backups and support plans.",
-        "body": "We set everything up properly, keep it monitored and backed up, and stay on call with monthly support plans. We don't disappear on go-live day.",
+        "body": "We set everything up properly, keep an eye on it, back it up regularly, and stay with you on monthly support. We don't hand over and walk away.",
         "includes": [
           "Hosting setup",
-          "Domains and email",
-          "Monitoring",
+          "Domain and company email",
+          "Making sure it stays up",
           "Backups",
           "Updates",
-          "Monthly support plans"
+          "Monthly support"
         ]
       }
     ],
     "detail": {
       "websites": {
         "eyebrow": "Websites",
-        "title": "Websites that work as hard as you do.",
-        "lead": "Marketing sites, portfolios, landing pages and online stores. Designed to convert, built to last, and fast on every device.",
+        "title": "A website that brings you customers, even when you are closed.",
+        "lead": "Company sites, stores and campaign pages. Convincing, built to last for years, and fast on any device.",
         "fitTitle": "A good fit if you need",
         "fit": [
           "A new company website that finally looks the part",
@@ -245,7 +245,7 @@
       },
       "care": {
         "eyebrow": "Launch, hosting and support",
-        "title": "Go live calmly. Stay live confidently.",
+        "title": "Launch knowing someone is looking after it.",
         "lead": "Hosting, domains and email, monitoring, backups, updates and monthly support. The unglamorous work that keeps your product running.",
         "fitTitle": "A good fit if you",
         "fit": [
@@ -260,22 +260,22 @@
   "process": {
     "eyebrow": "Process",
     "title": "Scout. Plan. Build. Launch.",
-    "lead": "A clear path from first call to go-live, with working software in your hands every week.",
+    "lead": "Clear steps from the first call to launch, with something working in your hands every week.",
     "steps": [
       {
         "title": "Scout",
         "body": "We sit with you, map your workflow, and find the real problem before writing a line of code.",
         "deliverables": [
-          "Discovery workshop",
+          "A session to learn your business",
           "Workflow map",
           "Problem statement and goals"
         ]
       },
       {
         "title": "Plan",
-        "body": "Scope, structure, and design direction agreed upfront. You see what you're getting.",
+        "body": "We agree on what we build, how it is organised and how it looks, upfront. You know what you are getting.",
         "deliverables": [
-          "Scope and fixed price",
+          "Exact scope and fixed price",
           "Sitemap or system structure",
           "Design direction and key screens"
         ]
@@ -285,15 +285,15 @@
         "body": "Weekly working demos. Clean code, real data, and your feedback shaping each step.",
         "deliverables": [
           "Weekly working demos",
-          "Staging link you can try",
+          "A test link you can try",
           "Content and data import"
         ]
       },
       {
         "title": "Launch",
-        "body": "Deployment, training, and support. We don't disappear on go-live day.",
+        "body": "Launch, training and support. We don't hand over and walk away.",
         "deliverables": [
-          "Deployment and handover",
+          "Launch and handover",
           "Team training",
           "Support plan"
         ]
@@ -318,7 +318,7 @@
   "work": {
     "eyebrow": "Work",
     "title": "Selected work",
-    "lead": "Systems, stores and websites we've scouted, designed and built for real businesses.",
+    "lead": "Systems, stores and websites we've built for real businesses.",
     "filters": {
       "all": "All",
       "websites": "Websites",
@@ -346,7 +346,7 @@
         "features": [
           "POS, invoices, returns and barcode label printing",
           "Product and pattern tracking through production",
-          "Shipping companies with daily COD reports",
+          "Shipping companies with a daily collection report",
           "Installments, treasury, expenses and transfers",
           "Partners and owners settlement reports",
           "HR: attendance, payroll and payslips",
@@ -371,7 +371,7 @@
         "outcome": "A premium Arabic storefront for a specialty roaster, selling to coffee lovers at home and to cafés wholesale.",
         "features": [
           "Online store for single origins, blends and brewing tools",
-          "B2B wholesale portal for cafés and restaurants",
+          "Wholesale portal for cafés and restaurants",
           "Gift boxes and an academy section",
           "QR codes and PDF generation built in",
           "Arabic SEO and social sharing set up",
@@ -439,11 +439,11 @@
         "title": "Dopa Beans",
         "outcome": "A cashier system that runs on the café's own computer and keeps selling even when the internet is down.",
         "features": [
-          "Local-first: any tablet or laptop on the café Wi-Fi joins instantly",
+          "Opens on any tablet or laptop on the café Wi-Fi",
           "Live sync between cashier and admin, no refresh needed",
           "Shifts, returns and drawer expenses at the counter",
           "PIN login per staff member, stored encrypted",
-          "Self-healing service that restarts itself and starts with the PC",
+          "If the computer restarts, the system starts itself again",
           "Online menu link and an optional cloud mode"
         ],
         "illustrative": true
@@ -483,9 +483,9 @@
         "features": [
           "Smart products built from ingredient recipes",
           "Multi-warehouse stock, transfers, waste and adjustments",
-          "Shift reports and daily Z reports",
+          "Shift reports and the end-of-day close",
           "Offers, gift cards and pricing tools",
-          "CRM and marketing dashboards",
+          "Customers and marketing in one place",
           "Finance, HR and security dashboards"
         ],
         "illustrative": true
@@ -500,7 +500,7 @@
         "gallery": [
           "/work/asp-clothing/photo-1.webp"
         ],
-        "tag": "Store + POS + API",
+        "tag": "Store + POS",
         "title": "ASP Clothing",
         "outcome": "One platform for a clothing brand: the shop counter and the online store share the same stock and customers.",
         "features": [
@@ -574,9 +574,9 @@
     "lead": "We are a small, senior team. You talk to the people who build your product.",
     "items": [
       "We start with your business, not a template.",
-      "Design and engineering under one roof, so nothing gets lost in handoff.",
+      "The same team designs and builds, so nothing gets lost in between.",
       "Fast, secure, bilingual by default: Arabic and English done properly, right to left included.",
-      "Straight communication. Clear scope, clear price, clear dates."
+      "Straight talk: clear scope, clear price, clear dates."
     ]
   },
   "marquee": {
@@ -590,7 +590,7 @@
       "Dashboards",
       "Arabic & English",
       "Works offline",
-      "Shipping & COD",
+      "Shipping & couriers",
       "Installments",
       "QR menus",
       "WhatsApp"
@@ -632,7 +632,7 @@
     "items": [
       {
         "q": "How long does a project take?",
-        "a": "A marketing website usually takes 2 to 4 weeks. A custom system takes 6 to 12 weeks depending on scope."
+        "a": "It depends on the size. We agree the timeline upfront, and you see a working demo every week until it is done."
       },
       {
         "q": "Do you work in Arabic and English?",
@@ -644,7 +644,7 @@
       },
       {
         "q": "How does pricing work?",
-        "a": "Fixed price per scope after a short discovery call. No surprises."
+        "a": "A fixed price for what you need, after a short call to understand your project. No surprises."
       }
     ]
   },
@@ -656,7 +656,7 @@
   "about": {
     "eyebrow": "About",
     "title": "A build studio that scouts first.",
-    "story": "Solutions Scouts is a product-minded build studio. We started by building the systems businesses kept asking for, and kept going. Today we design and build websites, business systems and web apps for companies across the region.",
+    "story": "Solutions Scouts started with systems businesses really needed, and grew from there. Today we build websites, business systems and web apps for companies in Egypt and the region, and we stay with them after launch.",
     "valuesTitle": "What we stand for",
     "values": [
       {
@@ -686,7 +686,7 @@
     ],
     "morphwave": {
       "eyebrow": "Part of Morphive",
-      "body": "Solutions Scouts is the technology arm of Morphive, bringing product thinking and engineering to the group's clients and partners."
+      "body": "Solutions Scouts is part of the Morphive group, building websites and systems for the group's clients and partners."
     }
   },
   "contact": {
@@ -753,7 +753,7 @@
     "previewNote": "This is a preview link, so the form does not send yet. Reach us on WhatsApp in the meantime."
   },
   "footer": {
-    "tagline": "A product-minded build studio for websites, business systems and web apps.",
+    "tagline": "We build websites, business systems and web apps, and we always start by understanding your business.",
     "explore": "Explore",
     "services": "Services",
     "contact": "Contact",
