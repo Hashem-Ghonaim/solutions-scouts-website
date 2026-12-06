@@ -3,28 +3,17 @@ import { NextResponse, type NextRequest } from 'next/server';
 const locales = ['ar', 'en'];
 const COOKIE = 'NEXT_LOCALE';
 
-function detect(req: NextRequest): string {
-  const fromCookie = req.cookies.get(COOKIE)?.value;
-  if (fromCookie && locales.includes(fromCookie)) return fromCookie;
-  // First visit always opens in English; the visitor's own choice (cookie) wins after that.
-  return 'en';
-}
-
+// Runs only for paths without a locale (e.g. "/" or "/work"), so normal page views are served
+// straight from the CDN with no middleware invocation. The chosen locale is remembered by a
+// cookie that the page itself sets (see app/[locale]/layout.tsx).
 export function middleware(req: NextRequest) {
-  const { pathname } = req.nextUrl;
-  const seg = pathname.split('/')[1];
-  if (locales.includes(seg)) {
-    const res = NextResponse.next();
-    if (req.cookies.get(COOKIE)?.value !== seg) {
-      res.cookies.set(COOKIE, seg, { path: '/', maxAge: 60 * 60 * 24 * 365, sameSite: 'lax' });
-    }
-    return res;
-  }
+  const fromCookie = req.cookies.get(COOKIE)?.value;
+  const locale = fromCookie && locales.includes(fromCookie) ? fromCookie : 'en';
   const url = req.nextUrl.clone();
-  url.pathname = `/${detect(req)}${pathname === '/' ? '' : pathname}`;
+  url.pathname = `/${locale}${req.nextUrl.pathname === '/' ? '' : req.nextUrl.pathname}`;
   return NextResponse.redirect(url);
 }
 
 export const config = {
-  matcher: ['/((?!api|_next|brand|fonts|favicon|icon|apple-icon|opengraph-image|robots.txt|sitemap.xml|.*\..*).*)'],
+  matcher: ['/((?!(?:ar|en)(?:/|$)|api|_next|brand|fonts|favicon|icon|apple-icon|opengraph-image|robots.txt|sitemap.xml|.*\\..*).*)'],
 };

@@ -77,7 +77,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
       suppressHydrationWarning
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        <script dangerouslySetInnerHTML={{ __html: `document.documentElement.classList.add('js');document.cookie='NEXT_LOCALE=${locale};path=/;max-age=31536000;samesite=lax'` }} />
         <JsonLd data={org} />
       </head>
       <body>

@@ -34,7 +34,14 @@ const nextConfig = isExport
       poweredByHeader: false,
       images: { formats: ['image/avif', 'image/webp'] },
       async headers() {
-        return [{ source: '/:path*', headers: securityHeaders }];
+        // Images in /public keep stable names, so cache them in the browser for a day and let the CDN
+        // refresh them in the background for a week: repeat visits stop hitting Vercel for every image.
+        const assetCache = [{ key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' }];
+        return [
+          { source: '/:path*', headers: securityHeaders },
+          { source: '/work/:path*', headers: assetCache },
+          { source: '/brand/:path*', headers: assetCache },
+        ];
       },
     };
 
