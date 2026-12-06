@@ -127,7 +127,7 @@ export function Work({ locale, m }: S) {
         </div>
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 32, gap: 16, flexWrap: 'wrap' }}>
           <div className="carousel__ctrl">
-            <button type="button" className="round-btn" data-prev aria-label={m.common.prev}><Arrow className="" style={{ transform: 'scaleX(-1)' }} /></button>
+            <button type="button" className="round-btn" data-prev aria-label={m.common.prev}><Arrow className="arrow-back" /></button>
             <button type="button" className="round-btn" data-next aria-label={m.common.next}><Arrow className="" /></button>
             <span className="drag-hint">{m.common.dragHint}</span>
           </div>
