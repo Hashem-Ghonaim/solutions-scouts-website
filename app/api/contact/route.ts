@@ -31,6 +31,9 @@ async function sendEmail(d: ReturnType<typeof contactSchema.parse>) {
   const to = process.env.CONTACT_TO_EMAIL;
   if (!key || !to) {
     console.warn('[contact] RESEND_API_KEY or CONTACT_TO_EMAIL missing; lead not emailed:', d.email);
+    // In production, never tell a client "sent" when nothing can deliver it (no email and no lead store):
+    // fail so the form shows the error with the WhatsApp fallback.
+    if (process.env.NODE_ENV === 'production' && !process.env.SUPABASE_URL) throw new Error('contact delivery not configured');
     return;
   }
   const rows: [string, string][] = [
