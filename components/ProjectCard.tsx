@@ -9,7 +9,7 @@ export type Project = Messages['work']['projects'][number];
 export function ProjectLogo({ p, size = 52 }: { p: Project; size?: number }) {
   return (
     <span className={`plogo ${p.logoDark ? 'plogo--dark' : ''}`} style={{ width: size, height: size }}>
-      {p.logo ? <img src={asset(p.logo)} alt="" /> : <IconWebsite style={{ width: '60%', height: '60%' }} />}
+      {p.logo ? <img src={asset(p.logo)} alt={p.title} /> : <IconWebsite style={{ width: '60%', height: '60%' }} />}
     </span>
   );
 }

@@ -1,0 +1,18 @@
+# Solutions Scouts (سوليوشنز سكاوتس)
+
+> Solutions Scouts designs and builds websites, custom business systems and web apps for companies in Egypt and the Gulf, then hosts and supports them. It is the tech arm of Morphive Business Hub. The site is available in Arabic (/ar) and English (/en).
+
+## Services
+- [Website design and development](https://solutionsscouts.com/en/services/websites): company sites, online stores and campaign pages in Arabic and English
+- [Custom business systems and web apps](https://solutionsscouts.com/en/services/systems): POS, inventory, bookings, dashboards and internal tools
+- [Launch, hosting and support](https://solutionsscouts.com/en/services/care): hosting, domains, backups, monitoring and monthly support
+
+## Key pages
+- [Our work](https://solutionsscouts.com/en/work)
+- [How we work](https://solutionsscouts.com/en/process)
+- [About](https://solutionsscouts.com/en/about)
+- [Start a project](https://solutionsscouts.com/en/contact)
+- [Arabic home](https://solutionsscouts.com/ar)
+
+## Related
+- Parent company: [Morphive](https://morphivehub.com): marketing, tech and operations under one roof.

@@ -35,7 +35,7 @@ export default async function ServiceDetail({ params }: P) {
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: m.nav.home, url: `${site.url}/${locale}` }, { name: m.nav.services, url: `${site.url}/${locale}/services` }, { name: block.title, url: `${site.url}/${locale}/services/${slug}` }])} />
-      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Service', name: block.title, description: d.lead, inLanguage: locale, provider: { '@id': `${site.url}/#org` } }} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Service', name: block.title, serviceType: block.title, description: d.lead, url: `${site.url}/${locale}/services/${slug}`, inLanguage: locale, provider: { '@id': `${site.url}/#org` }, areaServed: [{ '@type': 'Country', name: 'Egypt' }, { '@type': 'Place', name: 'GCC' }] }} />
       <PageHero eyebrow={d.eyebrow} title={d.title} lead={d.lead} crumbs={[{ href: `/${locale}`, label: m.nav.home }, { href: `/${locale}/services`, label: m.nav.services }, { label: block.title }]}>
         <div className="fade-in" style={{ ['--d' as string]: '0.7s', display: 'flex', gap: 14, flexWrap: 'wrap' }}>
           <StartButton locale={locale} label={m.nav.start} className="btn btn--lg" />

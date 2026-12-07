@@ -14,12 +14,9 @@ export const site = {
     en: process.env.NEXT_PUBLIC_ADDRESS_EN || 'Egypt',
     ar: process.env.NEXT_PUBLIC_ADDRESS_AR || 'مصر',
   } as Record<Locale, string>,
-  // TODO(Hashem): real social profile links
   social: [
-    { name: 'LinkedIn', href: '#' },
-    { name: 'Instagram', href: '#' },
-    { name: 'Facebook', href: '#' },
-    { name: 'GitHub', href: '#' },
+    { name: 'Facebook', href: 'https://www.facebook.com/Solutionsscouts/' },
+    { name: 'Instagram', href: 'https://www.instagram.com/solutionscouts46/' },
   ],
   flags: {
     showStats: process.env.NEXT_PUBLIC_SHOW_STATS === 'true',

@@ -10,6 +10,8 @@ export function buildMetadata(locale: Locale, key: Exclude<MetaKey, 'siteName'>,
   const title = override?.title ?? entry.title;
   const description = override?.description ?? entry.description;
   const url = `${site.url}/${locale}${path}`;
+  // openGraph بتاع الصفحة بيلغي صورة الـ layout، فبنحط صورة الـ OG بتاعة اللغة صراحةً في كل صفحة
+  const image = { url: `${site.url}/${locale}/opengraph-image`, width: 1200, height: 630, alt: m.siteName };
   return {
     metadataBase: new URL(site.url),
     title: { absolute: title },
@@ -22,8 +24,9 @@ export function buildMetadata(locale: Locale, key: Exclude<MetaKey, 'siteName'>,
       type: 'website', url, title, description, siteName: m.siteName,
       locale: locale === 'ar' ? 'ar_EG' : 'en_US',
       alternateLocale: locale === 'ar' ? 'en_US' : 'ar_EG',
+      images: [image],
     },
-    twitter: { card: 'summary_large_image', title, description },
+    twitter: { card: 'summary_large_image', title, description, images: [image.url] },
   };
 }
 

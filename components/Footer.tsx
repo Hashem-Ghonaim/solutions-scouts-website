@@ -42,7 +42,7 @@ export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
             </ul>
             <h3 style={{ marginTop: 28 }}>{f.social}</h3>
             <div className="socials">
-              {site.social.map((s) => <a key={s.name} href={s.href} aria-label={s.name}>{s.name}</a>)}
+              {site.social.map((s) => <a key={s.name} href={s.href} aria-label={s.name} target="_blank" rel="noopener noreferrer">{s.name}</a>)}
             </div>
           </div>
         </div>
@@ -50,6 +50,7 @@ export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
           <span>{f.copyright}</span>
           <nav aria-label="Legal">
             <Link href={L('/privacy')} className="link-ghost">{f.privacy}</Link>
+            <a href={locale === 'ar' ? 'https://morphivehub.com' : 'https://morphivehub.com/en'} className="link-ghost">{locale === 'ar' ? 'جزء من مورفايف' : 'Part of Morphive'}</a>
             <Link href={`/${other}`} hrefLang={other} lang={other} className="lang-toggle"><LangLabel to={other} /></Link>
           </nav>
         </div>

@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: P) {
   const { locale, slug } = await params;
   const p = getMessages(locale).work.projects.find((x) => x.slug === slug);
   if (!p) return {};
-  return buildMetadata(locale, 'work', `/work/${slug}`, { title: `${p.title} | ${getMessages(locale).meta.siteName}`, description: p.outcome });
+  return buildMetadata(locale, 'work', `/work/${slug}`, { title: `${p.title}: ${locale === 'ar' ? 'دراسة حالة' : 'Case Study'} | ${getMessages(locale).meta.siteName}`, description: p.outcome });
 }
 
 export default async function CaseStudy({ params }: P) {
