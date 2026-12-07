@@ -23,6 +23,7 @@ export default function Footer({ locale, m }: { locale: Locale; m: Messages }) {
             <h3>{f.explore}</h3>
             <ul>
               <li><Link href={L('/work')}>{m.nav.work}</Link></li>
+              <li><Link href={L('/blog')}>{locale === 'ar' ? 'المدونة' : 'Blog'}</Link></li>
               <li><Link href={L('/process')}>{m.nav.process}</Link></li>
               <li><Link href={L('/about')}>{m.nav.about}</Link></li>
               <li><Link href={L('/contact')}>{m.nav.contact}</Link></li>

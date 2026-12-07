@@ -2,11 +2,13 @@ import type { MetadataRoute } from 'next';
 
 export const dynamic = 'force-static';
 import { getMessages, locales } from '@/lib/i18n';
+import { blogSlugs } from '@/lib/blog';
 import { site, staticPaths } from '@/lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const projects = getMessages('en').work.projects.map((p) => `/work/${p.slug}`);
-  return [...staticPaths, ...projects].flatMap((path) =>
+  const posts = ['/blog', ...blogSlugs.map((s) => `/blog/${s}`)];
+  return [...staticPaths, ...projects, ...posts].flatMap((path) =>
     locales.map((l) => ({
       url: `${site.url}/${l}${path}`,
       lastModified: new Date(),
